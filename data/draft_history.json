@@ -207,11 +207,8 @@
           "team": "WAS"
         }
       },
-      "accolades": {
-        "probowl": 2
-      },
       "draftGrade": {
-        "tier": "Elite",
+        "tier": "Starter",
         "score": 93.2,
         "classRank": 2,
         "classSize": 145,
@@ -818,8 +815,7 @@
         }
       },
       "accolades": {
-        "allpro1_st": 1,
-        "probowl": 1
+        "allpro1_st": 1
       },
       "draftGrade": {
         "tier": "Elite",
@@ -1009,11 +1005,8 @@
           "pass_defended": 1
         }
       },
-      "accolades": {
-        "probowl": 2
-      },
       "draftGrade": {
-        "tier": "Elite",
+        "tier": "Starter",
         "score": 95.4,
         "classRank": 35,
         "classSize": 145,
@@ -1109,8 +1102,7 @@
         }
       },
       "accolades": {
-        "allpro2": 1,
-        "probowl": 1
+        "allpro2": 1
       },
       "draftGrade": {
         "tier": "Elite",
@@ -1442,8 +1434,7 @@
       },
       "accolades": {
         "allpro1": 4,
-        "allpro2": 2,
-        "probowl": 4
+        "allpro2": 2
       },
       "draftGrade": {
         "tier": "Elite",
@@ -1743,11 +1734,8 @@
           "pass_defended": 1
         }
       },
-      "accolades": {
-        "probowl": 2
-      },
       "draftGrade": {
-        "tier": "Elite",
+        "tier": "Starter",
         "score": 96.4,
         "classRank": 30,
         "classSize": 145,
@@ -1894,11 +1882,8 @@
           "pass_defended": 0
         }
       },
-      "accolades": {
-        "probowl": 3
-      },
       "draftGrade": {
-        "tier": "Elite",
+        "tier": "Starter",
         "score": 96.7,
         "classRank": 29,
         "classSize": 145,
@@ -2758,8 +2743,7 @@
         "sbmvp": true,
         "opoy": true,
         "allpro1": 2,
-        "allpro2": 1,
-        "probowl": 5
+        "allpro2": 1
       },
       "draftGrade": {
         "tier": "Elite",
@@ -3093,8 +3077,7 @@
         }
       },
       "accolades": {
-        "allpro1": 1,
-        "probowl": 3
+        "allpro1": 1
       },
       "draftGrade": {
         "tier": "Elite",
@@ -3371,11 +3354,8 @@
           "team": "PIT"
         }
       },
-      "accolades": {
-        "probowl": 2
-      },
       "draftGrade": {
-        "tier": "Elite",
+        "tier": "Starter",
         "score": 95.7,
         "classRank": 13,
         "classSize": 145,
@@ -3535,8 +3515,7 @@
       },
       "accolades": {
         "allpro1": 1,
-        "allpro2": 5,
-        "probowl": 4
+        "allpro2": 5
       },
       "draftGrade": {
         "tier": "Elite",
@@ -4954,11 +4933,8 @@
           "pass_defended": 1
         }
       },
-      "accolades": {
-        "probowl": 2
-      },
       "draftGrade": {
-        "tier": "Elite",
+        "tier": "Starter",
         "score": 90.9,
         "classRank": 47,
         "classSize": 145,
@@ -5708,11 +5684,8 @@
           "team": "TB"
         }
       },
-      "accolades": {
-        "probowl": 3
-      },
       "draftGrade": {
-        "tier": "Elite",
+        "tier": "Starter",
         "score": 95.0,
         "classRank": 10,
         "classSize": 145,
@@ -6098,8 +6071,7 @@
         }
       },
       "accolades": {
-        "allpro2": 1,
-        "probowl": 3
+        "allpro2": 1
       },
       "draftGrade": {
         "tier": "Elite",
@@ -6586,9 +6558,6 @@
           "team": "WAS"
         }
       },
-      "accolades": {
-        "probowl": 2
-      },
       "draftGrade": {
         "tier": "Starter",
         "score": 61.0,
@@ -6827,7 +6796,7 @@
         "allpro1": 1,
         "allpro2": 1,
         "allpro1_st": 1,
-        "probowl": 2
+        "probowl": 1
       },
       "draftGrade": {
         "tier": "Elite",
@@ -7278,11 +7247,8 @@
         "2019": 12,
         "2020": 1
       },
-      "accolades": {
-        "probowl": 4
-      },
       "draftGrade": {
-        "tier": "Elite",
+        "tier": "Starter",
         "score": 53.8,
         "classRank": 76,
         "classSize": 145,
@@ -8218,9 +8184,6 @@
       "espnRank": 127,
       "espnGrade": 67.0,
       "espnId": "8728",
-      "accolades": {
-        "probowl": 2
-      },
       "draftGrade": {
         "tier": "Bust",
         "score": 0.0,
@@ -10036,8 +9999,7 @@
         }
       },
       "accolades": {
-        "allpro2_st": 1,
-        "probowl": 1
+        "allpro2_st": 1
       },
       "draftGrade": {
         "tier": "Elite",
@@ -10985,8 +10947,7 @@
         }
       },
       "accolades": {
-        "allpro2": 1,
-        "probowl": 1
+        "allpro2": 1
       },
       "draftGrade": {
         "tier": "Elite",
@@ -11767,6 +11728,9 @@
         "2023": 9,
         "2024": 16,
         "2025": 2
+      },
+      "accolades": {
+        "probowl": 1
       },
       "draftGrade": {
         "tier": "Starter",
@@ -12555,8 +12519,7 @@
         }
       },
       "accolades": {
-        "allpro2": 1,
-        "probowl": 2
+        "allpro2": 1
       },
       "draftGrade": {
         "tier": "Elite",
@@ -13176,8 +13139,7 @@
         }
       },
       "accolades": {
-        "allpro2": 1,
-        "probowl": 3
+        "allpro2": 1
       },
       "draftGrade": {
         "tier": "Elite",
@@ -13590,11 +13552,8 @@
         "2013": 16,
         "2014": 16
       },
-      "accolades": {
-        "probowl": 2
-      },
       "draftGrade": {
-        "tier": "Elite",
+        "tier": "Starter",
         "score": 24.9,
         "classRank": 100,
         "classSize": 145,
@@ -13823,11 +13782,8 @@
           "pass_defended": 0
         }
       },
-      "accolades": {
-        "probowl": 3
-      },
       "draftGrade": {
-        "tier": "Elite",
+        "tier": "Starter",
         "score": 92.8,
         "classRank": 43,
         "classSize": 145,
@@ -14779,8 +14735,7 @@
         }
       },
       "accolades": {
-        "allpro1": 1,
-        "probowl": 3
+        "allpro1": 1
       },
       "draftGrade": {
         "tier": "Elite",
@@ -15160,9 +15115,6 @@
           "sacks": 1,
           "team": "DET"
         }
-      },
-      "accolades": {
-        "probowl": 1
       },
       "draftGrade": {
         "tier": "Starter",
@@ -16440,8 +16392,7 @@
       },
       "accolades": {
         "allpro1": 1,
-        "allpro2": 2,
-        "probowl": 1
+        "allpro2": 2
       },
       "draftGrade": {
         "tier": "Elite",
@@ -16715,8 +16666,7 @@
         }
       },
       "accolades": {
-        "oroy": true,
-        "probowl": 1
+        "oroy": true
       },
       "draftGrade": {
         "tier": "Backup",
@@ -16762,11 +16712,8 @@
         "2014": 16,
         "2015": 16
       },
-      "accolades": {
-        "probowl": 3
-      },
       "draftGrade": {
-        "tier": "Elite",
+        "tier": "Starter",
         "score": 42.7,
         "classRank": 91,
         "classSize": 167,
@@ -17030,8 +16977,7 @@
         }
       },
       "accolades": {
-        "allpro2": 1,
-        "probowl": 1
+        "allpro2": 1
       },
       "draftGrade": {
         "tier": "Starter",
@@ -17218,9 +17164,6 @@
           "interceptions": 0,
           "pass_defended": 0
         }
-      },
-      "accolades": {
-        "probowl": 1
       },
       "draftGrade": {
         "tier": "Starter",
@@ -17755,8 +17698,7 @@
       },
       "accolades": {
         "allpro1": 2,
-        "allpro2": 2,
-        "probowl": 4
+        "allpro2": 2
       },
       "draftGrade": {
         "tier": "Elite",
@@ -18217,8 +18159,7 @@
         }
       },
       "accolades": {
-        "allpro2": 1,
-        "probowl": 2
+        "allpro2": 1
       },
       "draftGrade": {
         "tier": "Elite",
@@ -18415,8 +18356,7 @@
         }
       },
       "accolades": {
-        "allpro1": 1,
-        "probowl": 1
+        "allpro1": 1
       },
       "draftGrade": {
         "tier": "Elite",
@@ -18539,8 +18479,7 @@
         }
       },
       "accolades": {
-        "allpro2": 2,
-        "probowl": 4
+        "allpro2": 2
       },
       "draftGrade": {
         "tier": "Elite",
@@ -18781,9 +18720,6 @@
         "2013": 16,
         "2014": 14
       },
-      "accolades": {
-        "probowl": 1
-      },
       "draftGrade": {
         "tier": "Starter",
         "score": 17.6,
@@ -18911,8 +18847,7 @@
         }
       },
       "accolades": {
-        "allpro2": 1,
-        "probowl": 2
+        "allpro2": 1
       },
       "draftGrade": {
         "tier": "Elite",
@@ -19269,8 +19204,7 @@
         }
       },
       "accolades": {
-        "allpro2": 1,
-        "probowl": 1
+        "allpro2": 1
       },
       "draftGrade": {
         "tier": "Elite",
@@ -19460,9 +19394,6 @@
           "team": "CHI"
         }
       },
-      "accolades": {
-        "probowl": 1
-      },
       "draftGrade": {
         "tier": "Starter",
         "score": 94.1,
@@ -19516,8 +19447,7 @@
         "2016": 7
       },
       "accolades": {
-        "allpro1": 2,
-        "probowl": 4
+        "allpro1": 2
       },
       "draftGrade": {
         "tier": "Elite",
@@ -19909,8 +19839,7 @@
         }
       },
       "accolades": {
-        "allpro2": 1,
-        "probowl": 1
+        "allpro2": 1
       },
       "draftGrade": {
         "tier": "Elite",
@@ -20612,11 +20541,8 @@
           "pass_defended": 0
         }
       },
-      "accolades": {
-        "probowl": 2
-      },
       "draftGrade": {
-        "tier": "Elite",
+        "tier": "Starter",
         "score": 87.6,
         "classRank": 57,
         "classSize": 167,
@@ -21333,11 +21259,8 @@
           "team": "MIA"
         }
       },
-      "accolades": {
-        "probowl": 2
-      },
       "draftGrade": {
-        "tier": "Elite",
+        "tier": "Starter",
         "score": 93.4,
         "classRank": 7,
         "classSize": 167,
@@ -21621,11 +21544,10 @@
         "2021": 15
       },
       "accolades": {
-        "allpro2": 1,
-        "probowl": 4
+        "allpro2": 1
       },
       "draftGrade": {
-        "tier": "Elite",
+        "tier": "Starter",
         "score": 94.6,
         "classRank": 52,
         "classSize": 167,
@@ -21756,8 +21678,7 @@
       },
       "accolades": {
         "allpro1_st": 3,
-        "allpro2_st": 1,
-        "probowl": 1
+        "allpro2_st": 1
       },
       "draftGrade": {
         "tier": "Starter",
@@ -22015,8 +21936,7 @@
         }
       },
       "accolades": {
-        "allpro1": 1,
-        "probowl": 3
+        "allpro1": 1
       },
       "draftGrade": {
         "tier": "Elite",
@@ -22215,8 +22135,7 @@
         }
       },
       "accolades": {
-        "allpro2": 1,
-        "probowl": 1
+        "allpro2": 1
       },
       "draftGrade": {
         "tier": "Elite",
@@ -23801,9 +23720,6 @@
           "qb_hits": 2
         }
       },
-      "accolades": {
-        "probowl": 1
-      },
       "draftGrade": {
         "tier": "Bust",
         "score": 0.0,
@@ -24909,9 +24825,6 @@
           "team": "DEN"
         }
       },
-      "accolades": {
-        "probowl": 1
-      },
       "draftGrade": {
         "tier": "Starter",
         "score": 94.7,
@@ -24970,9 +24883,6 @@
       "espnRank": 114,
       "espnGrade": 68.0,
       "espnId": "9676",
-      "accolades": {
-        "probowl": 1
-      },
       "draftGrade": {
         "tier": "Bust",
         "score": 0.0,
@@ -25449,8 +25359,7 @@
         "2017": 14
       },
       "accolades": {
-        "allpro1": 4,
-        "probowl": 4
+        "allpro1": 4
       },
       "draftGrade": {
         "tier": "Elite",
@@ -26193,8 +26102,7 @@
       },
       "accolades": {
         "allpro1_st": 1,
-        "allpro2_st": 1,
-        "probowl": 1
+        "allpro2_st": 1
       },
       "draftGrade": {
         "tier": "Starter",
@@ -26381,8 +26289,7 @@
         }
       },
       "accolades": {
-        "allpro1": 1,
-        "probowl": 3
+        "allpro1": 1
       },
       "draftGrade": {
         "tier": "Elite",
@@ -26917,8 +26824,7 @@
         }
       },
       "accolades": {
-        "allpro1": 2,
-        "probowl": 3
+        "allpro1": 2
       },
       "draftGrade": {
         "tier": "Elite",
@@ -27417,8 +27323,7 @@
         }
       },
       "accolades": {
-        "allpro2": 1,
-        "probowl": 4
+        "allpro2": 1
       },
       "draftGrade": {
         "tier": "Elite",
@@ -29445,9 +29350,6 @@
         "shuttle": null,
         "participated": true
       },
-      "accolades": {
-        "probowl": 2
-      },
       "draftGrade": {
         "tier": "Bust",
         "score": 0.0,
@@ -31099,9 +31001,6 @@
           "pass_defended": 6
         }
       },
-      "accolades": {
-        "probowl": 1
-      },
       "draftGrade": {
         "tier": "Starter",
         "score": 96.9,
@@ -32009,8 +31908,8 @@
         "participated": true
       },
       "espnRank": 0,
-      "espnGrade": 34.0,
-      "espnId": "9380",
+      "espnGrade": 0.0,
+      "espnId": "9379",
       "nflStats": {
         "2006": {
           "games": 1,
@@ -33327,8 +33226,7 @@
         }
       },
       "accolades": {
-        "allpro1": 3,
-        "probowl": 3
+        "allpro1": 3
       },
       "draftGrade": {
         "tier": "Elite",
@@ -33402,8 +33300,7 @@
       },
       "accolades": {
         "allpro1": 5,
-        "allpro2": 1,
-        "probowl": 6
+        "allpro2": 1
       },
       "draftGrade": {
         "tier": "Elite",
@@ -33585,9 +33482,6 @@
           "interceptions": 0,
           "pass_defended": 0
         }
-      },
-      "accolades": {
-        "probowl": 1
       },
       "draftGrade": {
         "tier": "Starter",
@@ -33795,8 +33689,7 @@
         "mvp": true,
         "opoy": true,
         "allpro1": 3,
-        "allpro2": 3,
-        "probowl": 4
+        "allpro2": 3
       },
       "draftGrade": {
         "tier": "Elite",
@@ -34223,8 +34116,7 @@
       "accolades": {
         "droy": true,
         "allpro1": 5,
-        "allpro2": 1,
-        "probowl": 4
+        "allpro2": 1
       },
       "draftGrade": {
         "tier": "Elite",
@@ -34396,8 +34288,7 @@
       },
       "accolades": {
         "allpro1": 1,
-        "allpro2": 1,
-        "probowl": 2
+        "allpro2": 1
       },
       "draftGrade": {
         "tier": "Elite",
@@ -34573,8 +34464,7 @@
         }
       },
       "accolades": {
-        "allpro1": 4,
-        "probowl": 3
+        "allpro1": 4
       },
       "draftGrade": {
         "tier": "Elite",
@@ -35023,9 +34913,6 @@
           "pass_defended": 0
         }
       },
-      "accolades": {
-        "probowl": 1
-      },
       "draftGrade": {
         "tier": "Starter",
         "score": 93.9,
@@ -35211,9 +35098,6 @@
           "interceptions": 2,
           "pass_defended": 2
         }
-      },
-      "accolades": {
-        "probowl": 1
       },
       "draftGrade": {
         "tier": "Starter",
@@ -35427,9 +35311,6 @@
           "team": "CLE"
         }
       },
-      "accolades": {
-        "probowl": 1
-      },
       "draftGrade": {
         "tier": "Starter",
         "score": 89.7,
@@ -35520,11 +35401,8 @@
           "pass_defended": 7
         }
       },
-      "accolades": {
-        "probowl": 2
-      },
       "draftGrade": {
-        "tier": "Elite",
+        "tier": "Starter",
         "score": 84.0,
         "classRank": 63,
         "classSize": 171,
@@ -35633,8 +35511,7 @@
       },
       "accolades": {
         "allpro1": 1,
-        "allpro2": 1,
-        "probowl": 2
+        "allpro2": 1
       },
       "draftGrade": {
         "tier": "Elite",
@@ -35727,9 +35604,6 @@
           "tackles_for_loss": 2,
           "qb_hits": 7
         }
-      },
-      "accolades": {
-        "probowl": 1
       },
       "draftGrade": {
         "tier": "Starter",
@@ -35904,11 +35778,10 @@
         "2019": 7
       },
       "accolades": {
-        "allpro2": 3,
-        "probowl": 4
+        "allpro2": 3
       },
       "draftGrade": {
-        "tier": "Elite",
+        "tier": "Starter",
         "score": 84.3,
         "classRank": 61,
         "classSize": 171,
@@ -35950,9 +35823,6 @@
         "2013": 16,
         "2014": 16,
         "2015": 7
-      },
-      "accolades": {
-        "probowl": 1
       },
       "draftGrade": {
         "tier": "Starter",
@@ -36167,9 +36037,6 @@
           "receiving_tds": 1,
           "team": "SEA"
         }
-      },
-      "accolades": {
-        "probowl": 1
       },
       "draftGrade": {
         "tier": "Starter",
@@ -36738,8 +36605,7 @@
       },
       "accolades": {
         "allpro1": 2,
-        "allpro2": 1,
-        "probowl": 4
+        "allpro2": 1
       },
       "draftGrade": {
         "tier": "Elite",
@@ -36864,9 +36730,6 @@
           "receiving_tds": 2,
           "team": "CHI"
         }
-      },
-      "accolades": {
-        "probowl": 1
       },
       "draftGrade": {
         "tier": "Starter",
@@ -37309,9 +37172,6 @@
           "team": "SEA"
         }
       },
-      "accolades": {
-        "probowl": 1
-      },
       "draftGrade": {
         "tier": "Starter",
         "score": 75.1,
@@ -37486,8 +37346,7 @@
         }
       },
       "accolades": {
-        "allpro2": 1,
-        "probowl": 1
+        "allpro2": 1
       },
       "draftGrade": {
         "tier": "Elite",
@@ -37966,8 +37825,7 @@
       },
       "accolades": {
         "allpro1": 1,
-        "allpro2": 1,
-        "probowl": 2
+        "allpro2": 1
       },
       "draftGrade": {
         "tier": "Elite",
@@ -38573,8 +38431,7 @@
         "2019": 6
       },
       "accolades": {
-        "allpro1": 1,
-        "probowl": 3
+        "allpro1": 1
       },
       "draftGrade": {
         "tier": "Elite",
@@ -39462,8 +39319,7 @@
         }
       },
       "accolades": {
-        "allpro1_st": 1,
-        "probowl": 1
+        "allpro1_st": 1
       },
       "draftGrade": {
         "tier": "Starter",
@@ -40546,8 +40402,7 @@
       },
       "accolades": {
         "allpro1": 1,
-        "allpro2": 2,
-        "probowl": 5
+        "allpro2": 2
       },
       "draftGrade": {
         "tier": "Elite",
@@ -41918,9 +41773,6 @@
           "qb_hits": 1
         }
       },
-      "accolades": {
-        "probowl": 1
-      },
       "draftGrade": {
         "tier": "Starter",
         "score": 63.8,
@@ -42255,9 +42107,6 @@
       "espnRank": 138,
       "espnGrade": 63.0,
       "espnId": "10644",
-      "accolades": {
-        "probowl": 1
-      },
       "draftGrade": {
         "tier": "Bust",
         "score": 0.0,
@@ -42671,11 +42520,8 @@
         "2017": 10,
         "2018": 6
       },
-      "accolades": {
-        "probowl": 2
-      },
       "draftGrade": {
-        "tier": "Elite",
+        "tier": "Starter",
         "score": 48.1,
         "classRank": 85,
         "classSize": 171,
@@ -42771,8 +42617,7 @@
         }
       },
       "accolades": {
-        "allpro1": 1,
-        "probowl": 2
+        "allpro1": 1
       },
       "draftGrade": {
         "tier": "Elite",
@@ -43406,8 +43251,7 @@
       },
       "accolades": {
         "allpro1": 1,
-        "allpro2": 1,
-        "probowl": 1
+        "allpro2": 1
       },
       "draftGrade": {
         "tier": "Elite",
@@ -45270,9 +45114,6 @@
           "interceptions": 1,
           "pass_defended": 5
         }
-      },
-      "accolades": {
-        "probowl": 1
       },
       "draftGrade": {
         "tier": "Starter",
@@ -48889,9 +48730,6 @@
       "espnRank": 170,
       "espnGrade": 56.0,
       "espnId": "10755",
-      "accolades": {
-        "probowl": 1
-      },
       "draftGrade": {
         "tier": "Bust",
         "score": 0.0,
@@ -49526,8 +49364,7 @@
       },
       "accolades": {
         "allpro1": 1,
-        "allpro2": 1,
-        "probowl": 3
+        "allpro2": 1
       },
       "draftGrade": {
         "tier": "Elite",
@@ -49875,8 +49712,7 @@
       },
       "accolades": {
         "oroy": true,
-        "mvp": true,
-        "probowl": 3
+        "mvp": true
       },
       "draftGrade": {
         "tier": "Elite",
@@ -50492,8 +50328,7 @@
       },
       "accolades": {
         "droy": true,
-        "allpro1": 1,
-        "probowl": 2
+        "allpro1": 1
       },
       "draftGrade": {
         "tier": "Elite",
@@ -50630,8 +50465,7 @@
         "2016": 8
       },
       "accolades": {
-        "allpro1": 2,
-        "probowl": 3
+        "allpro1": 2
       },
       "draftGrade": {
         "tier": "Elite",
@@ -50994,9 +50828,6 @@
           "pass_defended": 0
         }
       },
-      "accolades": {
-        "probowl": 1
-      },
       "draftGrade": {
         "tier": "Starter",
         "score": 98.3,
@@ -51307,7 +51138,8 @@
         }
       },
       "accolades": {
-        "sbmvp": true
+        "sbmvp": true,
+        "probowl": 1
       },
       "draftGrade": {
         "tier": "Elite",
@@ -51442,8 +51274,7 @@
         }
       },
       "accolades": {
-        "allpro2": 1,
-        "probowl": 2
+        "allpro2": 1
       },
       "draftGrade": {
         "tier": "Elite",
@@ -51826,8 +51657,7 @@
         }
       },
       "accolades": {
-        "allpro1": 1,
-        "probowl": 2
+        "allpro1": 1
       },
       "draftGrade": {
         "tier": "Elite",
@@ -51913,9 +51743,6 @@
           "pass_defended": 4
         }
       },
-      "accolades": {
-        "probowl": 1
-      },
       "draftGrade": {
         "tier": "Starter",
         "score": 77.1,
@@ -51978,8 +51805,7 @@
       },
       "accolades": {
         "allpro1": 1,
-        "allpro2": 1,
-        "probowl": 2
+        "allpro2": 1
       },
       "draftGrade": {
         "tier": "Elite",
@@ -53500,9 +53326,6 @@
           "team": "NYJ"
         }
       },
-      "accolades": {
-        "probowl": 1
-      },
       "draftGrade": {
         "tier": "Starter",
         "score": 99.0,
@@ -53994,8 +53817,7 @@
         }
       },
       "accolades": {
-        "allpro2_st": 1,
-        "probowl": 2
+        "allpro2_st": 1
       },
       "draftGrade": {
         "tier": "Elite",
@@ -54152,11 +53974,8 @@
           "qb_hits": 12
         }
       },
-      "accolades": {
-        "probowl": 3
-      },
       "draftGrade": {
-        "tier": "Elite",
+        "tier": "Starter",
         "score": 99.7,
         "classRank": 19,
         "classSize": 171,
@@ -54550,8 +54369,7 @@
         }
       },
       "accolades": {
-        "allpro2": 2,
-        "probowl": 3
+        "allpro2": 2
       },
       "draftGrade": {
         "tier": "Elite",
@@ -55983,8 +55801,7 @@
       },
       "accolades": {
         "allpro1": 2,
-        "allpro2": 1,
-        "probowl": 2
+        "allpro2": 1
       },
       "draftGrade": {
         "tier": "Elite",
@@ -56595,9 +56412,6 @@
         "2014": 16,
         "2015": 9,
         "2016": 16
-      },
-      "accolades": {
-        "probowl": 1
       },
       "draftGrade": {
         "tier": "Starter",
@@ -57370,9 +57184,6 @@
           "pass_defended": 0
         }
       },
-      "accolades": {
-        "probowl": 1
-      },
       "draftGrade": {
         "tier": "Starter",
         "score": 94.5,
@@ -57856,9 +57667,6 @@
           "interceptions": 1,
           "pass_defended": 3
         }
-      },
-      "accolades": {
-        "probowl": 1
       },
       "draftGrade": {
         "tier": "Starter",
@@ -59956,11 +59764,10 @@
         "2018": 1
       },
       "accolades": {
-        "allpro2": 1,
-        "probowl": 3
+        "allpro2": 1
       },
       "draftGrade": {
-        "tier": "Elite",
+        "tier": "Starter",
         "score": 70.0,
         "classRank": 71,
         "classSize": 171,
@@ -60725,8 +60532,7 @@
         }
       },
       "accolades": {
-        "allpro2": 1,
-        "probowl": 1
+        "allpro2": 1
       },
       "draftGrade": {
         "tier": "Starter",
@@ -61177,9 +60983,6 @@
           "rushing_yards": 0,
           "team": "NE"
         }
-      },
-      "accolades": {
-        "probowl": 4
       },
       "draftGrade": {
         "tier": "Bust",
@@ -61950,8 +61753,7 @@
       },
       "accolades": {
         "allpro1": 1,
-        "allpro2": 1,
-        "probowl": 2
+        "allpro2": 1
       },
       "draftGrade": {
         "tier": "Elite",
@@ -66484,8 +66286,11 @@
           "team": "LA"
         }
       },
+      "accolades": {
+        "probowl": 2
+      },
       "draftGrade": {
-        "tier": "Starter",
+        "tier": "Elite",
         "score": 98.3,
         "classRank": 1,
         "classSize": 174,
@@ -67154,9 +66959,6 @@
           "qb_hits": 1
         }
       },
-      "accolades": {
-        "probowl": 1
-      },
       "draftGrade": {
         "tier": "Starter",
         "score": 64.8,
@@ -67585,11 +67387,8 @@
           "pass_defended": 3
         }
       },
-      "accolades": {
-        "probowl": 3
-      },
       "draftGrade": {
-        "tier": "Elite",
+        "tier": "Starter",
         "score": 94.8,
         "classRank": 31,
         "classSize": 174,
@@ -67702,11 +67501,8 @@
           "pass_defended": 5
         }
       },
-      "accolades": {
-        "probowl": 3
-      },
       "draftGrade": {
-        "tier": "Elite",
+        "tier": "Starter",
         "score": 97.1,
         "classRank": 32,
         "classSize": 174,
@@ -67814,8 +67610,7 @@
         }
       },
       "accolades": {
-        "allpro2": 1,
-        "probowl": 1
+        "allpro2": 1
       },
       "draftGrade": {
         "tier": "Starter",
@@ -68385,11 +68180,10 @@
         "2021": 17
       },
       "accolades": {
-        "allpro2": 1,
-        "probowl": 5
+        "allpro2": 1
       },
       "draftGrade": {
-        "tier": "Elite",
+        "tier": "Starter",
         "score": 93.8,
         "classRank": 44,
         "classSize": 174,
@@ -68505,8 +68299,7 @@
         }
       },
       "accolades": {
-        "oroy": true,
-        "probowl": 1
+        "oroy": true
       },
       "draftGrade": {
         "tier": "Starter",
@@ -68727,9 +68520,6 @@
           "pass_defended": 0
         }
       },
-      "accolades": {
-        "probowl": 1
-      },
       "draftGrade": {
         "tier": "Starter",
         "score": 94.6,
@@ -68854,11 +68644,8 @@
           "pass_defended": 3
         }
       },
-      "accolades": {
-        "probowl": 4
-      },
       "draftGrade": {
-        "tier": "Elite",
+        "tier": "Starter",
         "score": 98.0,
         "classRank": 23,
         "classSize": 174,
@@ -70158,8 +69945,7 @@
         }
       },
       "accolades": {
-        "allpro2": 2,
-        "probowl": 2
+        "allpro2": 2
       },
       "draftGrade": {
         "tier": "Elite",
@@ -70617,8 +70403,7 @@
         "2018": 15
       },
       "accolades": {
-        "allpro1": 1,
-        "probowl": 2
+        "allpro1": 1
       },
       "draftGrade": {
         "tier": "Elite",
@@ -70947,8 +70732,7 @@
         }
       },
       "accolades": {
-        "allpro1": 2,
-        "probowl": 3
+        "allpro1": 2
       },
       "draftGrade": {
         "tier": "Elite",
@@ -71063,9 +70847,6 @@
           "interceptions": 2,
           "pass_defended": 4
         }
-      },
-      "accolades": {
-        "probowl": 1
       },
       "draftGrade": {
         "tier": "Starter",
@@ -73049,9 +72830,6 @@
           "team": "PHI"
         }
       },
-      "accolades": {
-        "probowl": 1
-      },
       "draftGrade": {
         "tier": "Starter",
         "score": 92.6,
@@ -73470,9 +73248,6 @@
           "receiving_tds": 4,
           "team": "LAC"
         }
-      },
-      "accolades": {
-        "probowl": 1
       },
       "draftGrade": {
         "tier": "Starter",
@@ -74503,9 +74278,6 @@
           "tackles_for_loss": 1,
           "qb_hits": 12
         }
-      },
-      "accolades": {
-        "probowl": 1
       },
       "draftGrade": {
         "tier": "Starter",
@@ -75643,9 +75415,6 @@
           "qb_hits": 2
         }
       },
-      "accolades": {
-        "probowl": 1
-      },
       "draftGrade": {
         "tier": "Backup",
         "score": 37.5,
@@ -76672,9 +76441,6 @@
           "team": "CHI"
         }
       },
-      "accolades": {
-        "probowl": 1
-      },
       "draftGrade": {
         "tier": "Starter",
         "score": 60.2,
@@ -77618,8 +77384,7 @@
       "espnGrade": 0.0,
       "espnId": "24052",
       "accolades": {
-        "allpro2_st": 1,
-        "probowl": 1
+        "allpro2_st": 1
       }
     },
     {
@@ -78371,9 +78136,6 @@
           "receiving_tds": 2,
           "team": "CHI"
         }
-      },
-      "accolades": {
-        "probowl": 1
       },
       "draftGrade": {
         "tier": "Starter",
@@ -80729,8 +80491,7 @@
       "espnGrade": 51.0,
       "espnId": "24130",
       "accolades": {
-        "allpro1_st": 1,
-        "probowl": 1
+        "allpro1_st": 1
       }
     },
     {
@@ -81692,9 +81453,6 @@
           "receiving_tds": 0,
           "team": "PIT"
         }
-      },
-      "accolades": {
-        "probowl": 1
       },
       "draftGrade": {
         "tier": "Bust",
@@ -82742,8 +82500,7 @@
       "accolades": {
         "droy": true,
         "allpro1": 3,
-        "allpro2": 1,
-        "probowl": 3
+        "allpro2": 1
       },
       "draftGrade": {
         "tier": "Elite",
@@ -82853,8 +82610,7 @@
       },
       "accolades": {
         "allpro1": 1,
-        "allpro2": 1,
-        "probowl": 4
+        "allpro2": 1
       },
       "draftGrade": {
         "tier": "Elite",
@@ -82925,7 +82681,7 @@
         "2025": 15
       },
       "accolades": {
-        "probowl": 4
+        "probowl": 2
       },
       "draftGrade": {
         "tier": "Elite",
@@ -83012,8 +82768,7 @@
         }
       },
       "accolades": {
-        "allpro1": 1,
-        "probowl": 4
+        "allpro1": 1
       },
       "draftGrade": {
         "tier": "Elite",
@@ -83069,11 +82824,8 @@
         "2019": 5,
         "2020": 7
       },
-      "accolades": {
-        "probowl": 2
-      },
       "draftGrade": {
-        "tier": "Elite",
+        "tier": "Starter",
         "score": 63.0,
         "classRank": 84,
         "classSize": 177,
@@ -83403,9 +83155,6 @@
           "team": "KC"
         }
       },
-      "accolades": {
-        "probowl": 1
-      },
       "draftGrade": {
         "tier": "Starter",
         "score": 78.1,
@@ -83725,9 +83474,6 @@
           "team": "PHI"
         }
       },
-      "accolades": {
-        "probowl": 1
-      },
       "draftGrade": {
         "tier": "Starter",
         "score": 86.1,
@@ -83967,8 +83713,7 @@
       },
       "accolades": {
         "allpro1": 3,
-        "allpro2": 1,
-        "probowl": 3
+        "allpro2": 1
       },
       "draftGrade": {
         "tier": "Elite",
@@ -84105,8 +83850,7 @@
         }
       },
       "accolades": {
-        "allpro1": 1,
-        "probowl": 2
+        "allpro1": 1
       },
       "draftGrade": {
         "tier": "Elite",
@@ -84268,8 +84012,7 @@
         "2020": 9
       },
       "accolades": {
-        "allpro1": 1,
-        "probowl": 1
+        "allpro1": 1
       },
       "draftGrade": {
         "tier": "Elite",
@@ -84331,8 +84074,7 @@
       },
       "accolades": {
         "allpro1": 2,
-        "allpro2": 2,
-        "probowl": 6
+        "allpro2": 2
       },
       "draftGrade": {
         "tier": "Elite",
@@ -84672,11 +84414,8 @@
           "team": "ARI"
         }
       },
-      "accolades": {
-        "probowl": 2
-      },
       "draftGrade": {
-        "tier": "Elite",
+        "tier": "Starter",
         "score": 88.2,
         "classRank": 15,
         "classSize": 177,
@@ -84829,8 +84568,7 @@
         }
       },
       "accolades": {
-        "allpro2": 2,
-        "probowl": 2
+        "allpro2": 2
       },
       "draftGrade": {
         "tier": "Elite",
@@ -85030,8 +84768,7 @@
         }
       },
       "accolades": {
-        "allpro1": 1,
-        "probowl": 1
+        "allpro1": 1
       },
       "draftGrade": {
         "tier": "Elite",
@@ -85291,8 +85028,7 @@
         }
       },
       "accolades": {
-        "allpro2": 1,
-        "probowl": 2
+        "allpro2": 1
       },
       "draftGrade": {
         "tier": "Elite",
@@ -86643,8 +86379,7 @@
         }
       },
       "accolades": {
-        "allpro1": 2,
-        "probowl": 3
+        "allpro1": 2
       },
       "draftGrade": {
         "tier": "Elite",
@@ -86836,9 +86571,6 @@
         "2017": 6,
         "2018": 5
       },
-      "accolades": {
-        "probowl": 1
-      },
       "draftGrade": {
         "tier": "Starter",
         "score": 59.5,
@@ -86980,11 +86712,8 @@
           "qb_hits": 3
         }
       },
-      "accolades": {
-        "probowl": 2
-      },
       "draftGrade": {
-        "tier": "Elite",
+        "tier": "Starter",
         "score": 93.5,
         "classRank": 47,
         "classSize": 177,
@@ -87052,8 +86781,7 @@
         }
       },
       "accolades": {
-        "allpro2": 1,
-        "probowl": 1
+        "allpro2": 1
       },
       "draftGrade": {
         "tier": "Starter",
@@ -87665,9 +87393,6 @@
           "qb_hits": 12
         }
       },
-      "accolades": {
-        "probowl": 1
-      },
       "draftGrade": {
         "tier": "Starter",
         "score": 98.5,
@@ -87784,11 +87509,8 @@
           "pass_defended": 0
         }
       },
-      "accolades": {
-        "probowl": 2
-      },
       "draftGrade": {
-        "tier": "Elite",
+        "tier": "Starter",
         "score": 87.0,
         "classRank": 48,
         "classSize": 177,
@@ -89875,9 +89597,6 @@
           "team": "BUF"
         }
       },
-      "accolades": {
-        "probowl": 1
-      },
       "draftGrade": {
         "tier": "Starter",
         "score": 95.2,
@@ -90639,9 +90358,6 @@
           "team": "LAC"
         }
       },
-      "accolades": {
-        "probowl": 1
-      },
       "draftGrade": {
         "tier": "Starter",
         "score": 69.5,
@@ -90877,8 +90593,7 @@
         }
       },
       "accolades": {
-        "allpro1": 2,
-        "probowl": 1
+        "allpro1": 2
       },
       "draftGrade": {
         "tier": "Elite",
@@ -91198,8 +90913,7 @@
       },
       "accolades": {
         "allpro1": 1,
-        "allpro2": 1,
-        "probowl": 3
+        "allpro2": 1
       },
       "draftGrade": {
         "tier": "Elite",
@@ -91500,11 +91214,8 @@
           "qb_hits": 10
         }
       },
-      "accolades": {
-        "probowl": 3
-      },
       "draftGrade": {
-        "tier": "Elite",
+        "tier": "Starter",
         "score": 95.3,
         "classRank": 24,
         "classSize": 177,
@@ -93010,8 +92721,7 @@
       },
       "accolades": {
         "allpro1": 1,
-        "allpro2": 1,
-        "probowl": 6
+        "allpro2": 1
       },
       "draftGrade": {
         "tier": "Elite",
@@ -93845,8 +93555,7 @@
         }
       },
       "accolades": {
-        "allpro2": 1,
-        "probowl": 1
+        "allpro2": 1
       },
       "draftGrade": {
         "tier": "Starter",
@@ -95579,11 +95288,8 @@
           "pass_defended": 1
         }
       },
-      "accolades": {
-        "probowl": 2
-      },
       "draftGrade": {
-        "tier": "Elite",
+        "tier": "Starter",
         "score": 91.7,
         "classRank": 46,
         "classSize": 177,
@@ -97521,8 +97227,7 @@
         }
       },
       "accolades": {
-        "allpro1": 1,
-        "probowl": 4
+        "allpro1": 1
       },
       "draftGrade": {
         "tier": "Elite",
@@ -98059,11 +97764,10 @@
         }
       },
       "accolades": {
-        "allpro2": 1,
-        "probowl": 4
+        "allpro2": 1
       },
       "draftGrade": {
-        "tier": "Elite",
+        "tier": "Starter",
         "score": 25.2,
         "classRank": 79,
         "classSize": 177,
@@ -98813,9 +98517,6 @@
           "rushing_yards": 15,
           "team": "TEN"
         }
-      },
-      "accolades": {
-        "probowl": 1
       },
       "draftGrade": {
         "tier": "Bust",
@@ -100584,8 +100285,7 @@
       "accolades": {
         "oroy": true,
         "mvp": true,
-        "opoy": true,
-        "probowl": 1
+        "opoy": true
       },
       "draftGrade": {
         "tier": "Elite",
@@ -100730,8 +100430,7 @@
       "accolades": {
         "droy": true,
         "allpro1": 1,
-        "allpro2": 2,
-        "probowl": 5
+        "allpro2": 2
       },
       "draftGrade": {
         "tier": "Elite",
@@ -101114,8 +100813,7 @@
       },
       "accolades": {
         "allpro1": 1,
-        "allpro1_st": 1,
-        "probowl": 5
+        "allpro1_st": 1
       },
       "draftGrade": {
         "tier": "Elite",
@@ -101300,11 +100998,8 @@
           "team": "PHI"
         }
       },
-      "accolades": {
-        "probowl": 5
-      },
       "draftGrade": {
-        "tier": "Elite",
+        "tier": "Starter",
         "score": 100.0,
         "classRank": 3,
         "classSize": 184,
@@ -101382,8 +101077,7 @@
         }
       },
       "accolades": {
-        "allpro1": 1,
-        "probowl": 1
+        "allpro1": 1
       },
       "draftGrade": {
         "tier": "Elite",
@@ -101563,8 +101257,7 @@
       },
       "accolades": {
         "allpro1": 1,
-        "allpro2": 1,
-        "probowl": 4
+        "allpro2": 1
       },
       "draftGrade": {
         "tier": "Elite",
@@ -101905,8 +101598,7 @@
         }
       },
       "accolades": {
-        "allpro1": 3,
-        "probowl": 2
+        "allpro1": 3
       },
       "draftGrade": {
         "tier": "Elite",
@@ -102275,9 +101967,6 @@
         "2018": 16,
         "2019": 5
       },
-      "accolades": {
-        "probowl": 1
-      },
       "draftGrade": {
         "tier": "Starter",
         "score": 62.2,
@@ -102391,11 +102080,8 @@
           "qb_hits": 2
         }
       },
-      "accolades": {
-        "probowl": 4
-      },
       "draftGrade": {
-        "tier": "Elite",
+        "tier": "Starter",
         "score": 96.2,
         "classRank": 30,
         "classSize": 184,
@@ -103044,11 +102730,8 @@
           "qb_hits": 8
         }
       },
-      "accolades": {
-        "probowl": 2
-      },
       "draftGrade": {
-        "tier": "Elite",
+        "tier": "Starter",
         "score": 99.4,
         "classRank": 18,
         "classSize": 184,
@@ -103435,9 +103118,6 @@
           "team": "NO"
         }
       },
-      "accolades": {
-        "probowl": 1
-      },
       "draftGrade": {
         "tier": "Starter",
         "score": 96.5,
@@ -103700,10 +103380,10 @@
         }
       },
       "accolades": {
-        "probowl": 2
+        "probowl": 1
       },
       "draftGrade": {
-        "tier": "Elite",
+        "tier": "Starter",
         "score": 96.5,
         "classRank": 29,
         "classSize": 184,
@@ -104102,11 +103782,8 @@
           "team": "CAR"
         }
       },
-      "accolades": {
-        "probowl": 2
-      },
       "draftGrade": {
-        "tier": "Elite",
+        "tier": "Starter",
         "score": 94.0,
         "classRank": 1,
         "classSize": 184,
@@ -104688,9 +104365,6 @@
           "qb_hits": 0
         }
       },
-      "accolades": {
-        "probowl": 1
-      },
       "draftGrade": {
         "tier": "Backup",
         "score": 51.1,
@@ -104956,11 +104630,8 @@
           "team": "TB"
         }
       },
-      "accolades": {
-        "probowl": 2
-      },
       "draftGrade": {
-        "tier": "Elite",
+        "tier": "Starter",
         "score": 93.6,
         "classRank": 13,
         "classSize": 184,
@@ -105771,11 +105442,8 @@
         "2021": 12,
         "2022": 4
       },
-      "accolades": {
-        "probowl": 2
-      },
       "draftGrade": {
-        "tier": "Elite",
+        "tier": "Starter",
         "score": 93.5,
         "classRank": 54,
         "classSize": 184,
@@ -107186,8 +106854,7 @@
         }
       },
       "accolades": {
-        "allpro1": 1,
-        "probowl": 1
+        "allpro1": 1
       },
       "draftGrade": {
         "tier": "Elite",
@@ -107324,9 +106991,6 @@
           "receiving_tds": 1,
           "team": "TEN"
         }
-      },
-      "accolades": {
-        "probowl": 1
       },
       "draftGrade": {
         "tier": "Starter",
@@ -107816,11 +107480,8 @@
           "qb_hits": 2
         }
       },
-      "accolades": {
-        "probowl": 3
-      },
       "draftGrade": {
-        "tier": "Elite",
+        "tier": "Starter",
         "score": 97.7,
         "classRank": 40,
         "classSize": 184,
@@ -112232,8 +111893,7 @@
         }
       },
       "accolades": {
-        "allpro2": 1,
-        "probowl": 1
+        "allpro2": 1
       },
       "draftGrade": {
         "tier": "Starter",
@@ -113668,8 +113328,7 @@
         }
       },
       "accolades": {
-        "allpro1": 3,
-        "probowl": 2
+        "allpro1": 3
       },
       "draftGrade": {
         "tier": "Elite",
@@ -114959,9 +114618,6 @@
           "rushing_yards": 0,
           "team": "LV"
         }
-      },
-      "accolades": {
-        "probowl": 1
       },
       "draftGrade": {
         "tier": "Backup",
@@ -119050,11 +118706,8 @@
           "team": "IND"
         }
       },
-      "accolades": {
-        "probowl": 2
-      },
       "draftGrade": {
-        "tier": "Elite",
+        "tier": "Starter",
         "score": 84.6,
         "classRank": 4,
         "classSize": 181,
@@ -119104,8 +118757,7 @@
       "espnGrade": 97.0,
       "espnId": "28956",
       "accolades": {
-        "oroy": true,
-        "probowl": 1
+        "oroy": true
       },
       "draftGrade": {
         "tier": "Bust",
@@ -119207,9 +118859,6 @@
         "2015": 16,
         "2016": 2,
         "2017": 16
-      },
-      "accolades": {
-        "probowl": 1
       },
       "draftGrade": {
         "tier": "Starter",
@@ -119760,8 +119409,7 @@
       "accolades": {
         "droy": true,
         "dpoy": true,
-        "allpro1": 2,
-        "probowl": 3
+        "allpro1": 2
       },
       "draftGrade": {
         "tier": "Elite",
@@ -119877,11 +119525,8 @@
           "pass_defended": 9
         }
       },
-      "accolades": {
-        "probowl": 2
-      },
       "draftGrade": {
-        "tier": "Elite",
+        "tier": "Starter",
         "score": 99.2,
         "classRank": 29,
         "classSize": 181,
@@ -120100,8 +119745,7 @@
         }
       },
       "accolades": {
-        "allpro2": 1,
-        "probowl": 3
+        "allpro2": 1
       },
       "draftGrade": {
         "tier": "Elite",
@@ -120739,11 +120383,8 @@
           "qb_hits": 2
         }
       },
-      "accolades": {
-        "probowl": 2
-      },
       "draftGrade": {
-        "tier": "Elite",
+        "tier": "Starter",
         "score": 89.4,
         "classRank": 32,
         "classSize": 181,
@@ -121039,9 +120680,6 @@
           "qb_hits": 15
         }
       },
-      "accolades": {
-        "probowl": 1
-      },
       "draftGrade": {
         "tier": "Starter",
         "score": 99.1,
@@ -121283,11 +120921,8 @@
         "2019": 16,
         "2020": 12
       },
-      "accolades": {
-        "probowl": 3
-      },
       "draftGrade": {
-        "tier": "Elite",
+        "tier": "Starter",
         "score": 90.5,
         "classRank": 57,
         "classSize": 181,
@@ -121393,9 +121028,6 @@
           "interceptions": 0,
           "pass_defended": 1
         }
-      },
-      "accolades": {
-        "probowl": 1
       },
       "draftGrade": {
         "tier": "Starter",
@@ -121572,6 +121204,9 @@
         "2023": 15,
         "2024": 16,
         "2025": 15
+      },
+      "accolades": {
+        "probowl": 1
       },
       "draftGrade": {
         "tier": "Starter",
@@ -121772,11 +121407,8 @@
           "pass_defended": 10
         }
       },
-      "accolades": {
-        "probowl": 3
-      },
       "draftGrade": {
-        "tier": "Elite",
+        "tier": "Starter",
         "score": 98.5,
         "classRank": 30,
         "classSize": 181,
@@ -121991,9 +121623,6 @@
           "receiving_tds": 0,
           "team": "LV"
         }
-      },
-      "accolades": {
-        "probowl": 1
       },
       "draftGrade": {
         "tier": "Starter",
@@ -123276,7 +122905,7 @@
       },
       "accolades": {
         "allpro1": 1,
-        "probowl": 4
+        "probowl": 2
       },
       "draftGrade": {
         "tier": "Elite",
@@ -123695,9 +123324,6 @@
           "interceptions": 0,
           "pass_defended": 2
         }
-      },
-      "accolades": {
-        "probowl": 1
       },
       "draftGrade": {
         "tier": "Starter",
@@ -124380,9 +124006,6 @@
         "2019": 3,
         "2020": 4
       },
-      "accolades": {
-        "probowl": 2
-      },
       "draftGrade": {
         "tier": "Starter",
         "score": 64.9,
@@ -124552,11 +124175,8 @@
           "pass_defended": 3
         }
       },
-      "accolades": {
-        "probowl": 2
-      },
       "draftGrade": {
-        "tier": "Elite",
+        "tier": "Starter",
         "score": 96.8,
         "classRank": 38,
         "classSize": 181,
@@ -125176,6 +124796,9 @@
         "shuttle": null,
         "participated": true
       },
+      "accolades": {
+        "probowl": 1
+      },
       "draftGrade": {
         "tier": "Bust",
         "score": 0.0,
@@ -125325,9 +124948,6 @@
           "interceptions": 0,
           "pass_defended": 3
         }
-      },
-      "accolades": {
-        "probowl": 1
       },
       "draftGrade": {
         "tier": "Starter",
@@ -125649,10 +125269,10 @@
         }
       },
       "accolades": {
-        "probowl": 4
+        "probowl": 1
       },
       "draftGrade": {
-        "tier": "Elite",
+        "tier": "Starter",
         "score": 97.4,
         "classRank": 1,
         "classSize": 181,
@@ -125701,11 +125321,8 @@
         "2019": 15,
         "2021": 1
       },
-      "accolades": {
-        "probowl": 2
-      },
       "draftGrade": {
-        "tier": "Elite",
+        "tier": "Starter",
         "score": 85.7,
         "classRank": 63,
         "classSize": 181,
@@ -125843,6 +125460,9 @@
           "interceptions": 1,
           "pass_defended": 7
         }
+      },
+      "accolades": {
+        "probowl": 1
       },
       "draftGrade": {
         "tier": "Starter",
@@ -126872,9 +126492,6 @@
           "qb_hits": 4
         }
       },
-      "accolades": {
-        "probowl": 1
-      },
       "draftGrade": {
         "tier": "Starter",
         "score": 83.8,
@@ -127123,11 +126740,8 @@
           "team": "DAL"
         }
       },
-      "accolades": {
-        "probowl": 2
-      },
       "draftGrade": {
-        "tier": "Elite",
+        "tier": "Starter",
         "score": 95.5,
         "classRank": 6,
         "classSize": 181,
@@ -127528,9 +127142,6 @@
           "receiving_tds": 0,
           "team": "CHI"
         }
-      },
-      "accolades": {
-        "probowl": 1
       },
       "draftGrade": {
         "tier": "Starter",
@@ -128057,9 +127668,6 @@
           "sacks": 28,
           "team": "ATL"
         }
-      },
-      "accolades": {
-        "probowl": 1
       },
       "draftGrade": {
         "tier": "Starter",
@@ -130143,9 +129751,6 @@
           "qb_hits": 0
         }
       },
-      "accolades": {
-        "probowl": 1
-      },
       "draftGrade": {
         "tier": "Starter",
         "score": 89.9,
@@ -130406,9 +130011,6 @@
           "tackles_for_loss": 2,
           "qb_hits": 7
         }
-      },
-      "accolades": {
-        "probowl": 1
       },
       "draftGrade": {
         "tier": "Starter",
@@ -130790,8 +130392,7 @@
         }
       },
       "accolades": {
-        "allpro1": 1,
-        "probowl": 3
+        "allpro1": 1
       },
       "draftGrade": {
         "tier": "Elite",
@@ -132421,9 +132022,6 @@
       "actualPick": 171,
       "actualTeam": "STL",
       "combineData": null,
-      "accolades": {
-        "probowl": 1
-      },
       "draftGrade": {
         "tier": "Bust",
         "score": 0.0,
@@ -132733,8 +132331,7 @@
         "participated": true
       },
       "accolades": {
-        "allpro1_st": 1,
-        "probowl": 1
+        "allpro1_st": 1
       }
     },
     {
@@ -136757,9 +136354,6 @@
         "2020": 15,
         "2021": 14
       },
-      "accolades": {
-        "probowl": 1
-      },
       "draftGrade": {
         "tier": "Starter",
         "score": 88.1,
@@ -137033,9 +136627,6 @@
           "tackles_for_loss": 3,
           "qb_hits": 8
         }
-      },
-      "accolades": {
-        "probowl": 1
       },
       "draftGrade": {
         "tier": "Starter",
@@ -138346,9 +137937,6 @@
           "team": "JAX"
         }
       },
-      "accolades": {
-        "probowl": 1
-      },
       "draftGrade": {
         "tier": "Starter",
         "score": 77.5,
@@ -138649,11 +138237,8 @@
           "pass_defended": 0
         }
       },
-      "accolades": {
-        "probowl": 2
-      },
       "draftGrade": {
-        "tier": "Elite",
+        "tier": "Starter",
         "score": 90.6,
         "classRank": 46,
         "classSize": 194,
@@ -138910,11 +138495,8 @@
           "team": "KC"
         }
       },
-      "accolades": {
-        "probowl": 2
-      },
       "draftGrade": {
-        "tier": "Elite",
+        "tier": "Starter",
         "score": 99.5,
         "classRank": 2,
         "classSize": 194,
@@ -139047,8 +138629,7 @@
       "espnGrade": 89.0,
       "espnId": "30260",
       "accolades": {
-        "allpro1_st": 1,
-        "probowl": 1
+        "allpro1_st": 1
       },
       "draftGrade": {
         "tier": "Bust",
@@ -139207,11 +138788,10 @@
         "2019": 16
       },
       "accolades": {
-        "allpro2": 1,
-        "probowl": 2
+        "allpro2": 1
       },
       "draftGrade": {
-        "tier": "Elite",
+        "tier": "Starter",
         "score": 83.0,
         "classRank": 66,
         "classSize": 194,
@@ -139596,11 +139176,8 @@
           "team": "WAS"
         }
       },
-      "accolades": {
-        "probowl": 2
-      },
       "draftGrade": {
-        "tier": "Elite",
+        "tier": "Starter",
         "score": 97.9,
         "classRank": 7,
         "classSize": 194,
@@ -139708,10 +139285,10 @@
         }
       },
       "accolades": {
-        "probowl": 2
+        "probowl": 1
       },
       "draftGrade": {
-        "tier": "Elite",
+        "tier": "Starter",
         "score": 99.1,
         "classRank": 26,
         "classSize": 194,
@@ -140169,6 +139746,9 @@
           "team": "SEA"
         }
       },
+      "accolades": {
+        "probowl": 1
+      },
       "draftGrade": {
         "tier": "Starter",
         "score": 77.8,
@@ -140619,9 +140199,6 @@
           "qb_hits": 1
         }
       },
-      "accolades": {
-        "probowl": 1
-      },
       "draftGrade": {
         "tier": "Starter",
         "score": 92.2,
@@ -141038,11 +140615,8 @@
           "team": "TB"
         }
       },
-      "accolades": {
-        "probowl": 2
-      },
       "draftGrade": {
-        "tier": "Elite",
+        "tier": "Starter",
         "score": 94.1,
         "classRank": 5,
         "classSize": 194,
@@ -142406,7 +141980,7 @@
         }
       },
       "accolades": {
-        "probowl": 4
+        "probowl": 3
       },
       "draftGrade": {
         "tier": "Elite",
@@ -142520,11 +142094,8 @@
         "2018": 15,
         "2019": 15
       },
-      "accolades": {
-        "probowl": 2
-      },
       "draftGrade": {
-        "tier": "Elite",
+        "tier": "Starter",
         "score": 81.4,
         "classRank": 67,
         "classSize": 194,
@@ -143035,11 +142606,8 @@
         "2020": 8,
         "2021": 0
       },
-      "accolades": {
-        "probowl": 2
-      },
       "draftGrade": {
-        "tier": "Elite",
+        "tier": "Starter",
         "score": 71.9,
         "classRank": 82,
         "classSize": 194,
@@ -143556,10 +143124,10 @@
         }
       },
       "accolades": {
-        "probowl": 2
+        "probowl": 1
       },
       "draftGrade": {
-        "tier": "Elite",
+        "tier": "Starter",
         "score": 97.9,
         "classRank": 4,
         "classSize": 194,
@@ -144445,9 +144013,6 @@
           "team": "SF"
         }
       },
-      "accolades": {
-        "probowl": 1
-      },
       "draftGrade": {
         "tier": "Starter",
         "score": 87.2,
@@ -145063,9 +144628,6 @@
           "tackles_for_loss": 1,
           "qb_hits": 2
         }
-      },
-      "accolades": {
-        "probowl": 1
       },
       "draftGrade": {
         "tier": "Backup",
@@ -146169,9 +145731,6 @@
         "2021": 0,
         "2022": 10,
         "2023": 1
-      },
-      "accolades": {
-        "probowl": 1
       },
       "draftGrade": {
         "tier": "Starter",
@@ -149547,9 +149106,6 @@
           "pass_defended": 7
         }
       },
-      "accolades": {
-        "probowl": 1
-      },
       "draftGrade": {
         "tier": "Starter",
         "score": 93.7,
@@ -152076,8 +151632,11 @@
           "qb_hits": 20
         }
       },
+      "accolades": {
+        "probowl": 3
+      },
       "draftGrade": {
-        "tier": "Starter",
+        "tier": "Elite",
         "score": 98.0,
         "classRank": 28,
         "classSize": 194,
@@ -155350,11 +154909,8 @@
           "qb_hits": 11
         }
       },
-      "accolades": {
-        "probowl": 3
-      },
       "draftGrade": {
-        "tier": "Elite",
+        "tier": "Starter",
         "score": 91.4,
         "classRank": 28,
         "classSize": 192,
@@ -155812,7 +155368,7 @@
       },
       "accolades": {
         "dpoy": true,
-        "probowl": 4
+        "probowl": 2
       },
       "draftGrade": {
         "tier": "Elite",
@@ -155875,9 +155431,6 @@
         "2023": 16,
         "2024": 17,
         "2025": 17
-      },
-      "accolades": {
-        "probowl": 1
       },
       "draftGrade": {
         "tier": "Starter",
@@ -156208,11 +155761,8 @@
           "pass_defended": 0
         }
       },
-      "accolades": {
-        "probowl": 4
-      },
       "draftGrade": {
-        "tier": "Elite",
+        "tier": "Starter",
         "score": 83.4,
         "classRank": 51,
         "classSize": 192,
@@ -156328,9 +155878,6 @@
           "team": "PIT"
         }
       },
-      "accolades": {
-        "probowl": 1
-      },
       "draftGrade": {
         "tier": "Starter",
         "score": 89.8,
@@ -156393,11 +155940,8 @@
         "2021": 12,
         "2022": 1
       },
-      "accolades": {
-        "probowl": 3
-      },
       "draftGrade": {
-        "tier": "Elite",
+        "tier": "Starter",
         "score": 71.6,
         "classRank": 77,
         "classSize": 192,
@@ -156550,11 +156094,10 @@
         }
       },
       "accolades": {
-        "oroy": true,
-        "probowl": 2
+        "oroy": true
       },
       "draftGrade": {
-        "tier": "Elite",
+        "tier": "Starter",
         "score": 93.1,
         "classRank": 8,
         "classSize": 192,
@@ -156661,7 +156204,7 @@
       },
       "accolades": {
         "dpoy": true,
-        "probowl": 4
+        "probowl": 1
       },
       "draftGrade": {
         "tier": "Elite",
@@ -156759,9 +156302,6 @@
         "2021": 8,
         "2022": 1
       },
-      "accolades": {
-        "probowl": 1
-      },
       "draftGrade": {
         "tier": "Starter",
         "score": 92.9,
@@ -156830,9 +156370,6 @@
           "pass_defended": 11
         }
       },
-      "accolades": {
-        "probowl": 2
-      },
       "draftGrade": {
         "tier": "Starter",
         "score": 67.4,
@@ -156895,7 +156432,7 @@
       },
       "accolades": {
         "allpro1": 1,
-        "probowl": 4
+        "probowl": 1
       },
       "draftGrade": {
         "tier": "Elite",
@@ -157014,8 +156551,7 @@
         }
       },
       "accolades": {
-        "allpro2": 1,
-        "probowl": 3
+        "allpro2": 1
       },
       "draftGrade": {
         "tier": "Elite",
@@ -157358,9 +156894,6 @@
           "pass_defended": 5
         }
       },
-      "accolades": {
-        "probowl": 1
-      },
       "draftGrade": {
         "tier": "Starter",
         "score": 76.7,
@@ -157539,9 +157072,6 @@
           "pass_defended": 0
         }
       },
-      "accolades": {
-        "probowl": 1
-      },
       "draftGrade": {
         "tier": "Starter",
         "score": 74.9,
@@ -157703,9 +157233,6 @@
           "interceptions": 0,
           "pass_defended": 0
         }
-      },
-      "accolades": {
-        "probowl": 1
       },
       "draftGrade": {
         "tier": "Backup",
@@ -158621,10 +158148,10 @@
         "2025": 17
       },
       "accolades": {
-        "probowl": 1
+        "probowl": 2
       },
       "draftGrade": {
-        "tier": "Starter",
+        "tier": "Elite",
         "score": 99.2,
         "classRank": 38,
         "classSize": 192,
@@ -158828,11 +158355,8 @@
           "team": "NO"
         }
       },
-      "accolades": {
-        "probowl": 2
-      },
       "draftGrade": {
-        "tier": "Elite",
+        "tier": "Starter",
         "score": 94.9,
         "classRank": 1,
         "classSize": 192,
@@ -159207,6 +158731,9 @@
           "interceptions": 0,
           "pass_defended": 2
         }
+      },
+      "accolades": {
+        "probowl": 1
       },
       "draftGrade": {
         "tier": "Starter",
@@ -160262,11 +159789,8 @@
           "team": "NYJ"
         }
       },
-      "accolades": {
-        "probowl": 2
-      },
       "draftGrade": {
-        "tier": "Elite",
+        "tier": "Starter",
         "score": 98.7,
         "classRank": 6,
         "classSize": 192,
@@ -161373,11 +160897,8 @@
           "team": "NO"
         }
       },
-      "accolades": {
-        "probowl": 4
-      },
       "draftGrade": {
-        "tier": "Elite",
+        "tier": "Starter",
         "score": 91.2,
         "classRank": 9,
         "classSize": 192,
@@ -163333,11 +162854,8 @@
         "2021": 17,
         "2022": 12
       },
-      "accolades": {
-        "probowl": 3
-      },
       "draftGrade": {
-        "tier": "Elite",
+        "tier": "Starter",
         "score": 89.2,
         "classRank": 56,
         "classSize": 192,
@@ -164252,11 +163770,8 @@
           "team": "BAL"
         }
       },
-      "accolades": {
-        "probowl": 2
-      },
       "draftGrade": {
-        "tier": "Elite",
+        "tier": "Starter",
         "score": 87.5,
         "classRank": 11,
         "classSize": 192,
@@ -167201,9 +166716,6 @@
           "interceptions": 2,
           "pass_defended": 2
         }
-      },
-      "accolades": {
-        "probowl": 1
       },
       "draftGrade": {
         "tier": "Starter",
@@ -172705,9 +172217,6 @@
         "2022": 17,
         "2023": 13
       },
-      "accolades": {
-        "probowl": 1
-      },
       "draftGrade": {
         "tier": "Starter",
         "score": 96.2,
@@ -173706,10 +173215,10 @@
         }
       },
       "accolades": {
-        "probowl": 2
+        "probowl": 1
       },
       "draftGrade": {
-        "tier": "Elite",
+        "tier": "Starter",
         "score": 96.6,
         "classRank": 4,
         "classSize": 182,
@@ -173766,11 +173275,8 @@
         "2023": 16,
         "2024": 17
       },
-      "accolades": {
-        "probowl": 2
-      },
       "draftGrade": {
-        "tier": "Elite",
+        "tier": "Starter",
         "score": 94.1,
         "classRank": 48,
         "classSize": 182,
@@ -173876,10 +173382,10 @@
         }
       },
       "accolades": {
-        "probowl": 1
+        "probowl": 2
       },
       "draftGrade": {
-        "tier": "Starter",
+        "tier": "Elite",
         "score": 90.0,
         "classRank": 26,
         "classSize": 182,
@@ -174052,9 +173558,6 @@
           "qb_hits": 0
         }
       },
-      "accolades": {
-        "probowl": 1
-      },
       "draftGrade": {
         "tier": "Starter",
         "score": 75.8,
@@ -174217,8 +173720,7 @@
       },
       "accolades": {
         "oroy": true,
-        "opoy": true,
-        "probowl": 2
+        "opoy": true
       },
       "draftGrade": {
         "tier": "Elite",
@@ -174436,9 +173938,6 @@
         "2023": 13,
         "2024": 0,
         "2025": 2
-      },
-      "accolades": {
-        "probowl": 1
       },
       "draftGrade": {
         "tier": "Starter",
@@ -174741,11 +174240,8 @@
           "team": "BAL"
         }
       },
-      "accolades": {
-        "probowl": 2
-      },
       "draftGrade": {
-        "tier": "Elite",
+        "tier": "Starter",
         "score": 93.4,
         "classRank": 6,
         "classSize": 182,
@@ -175005,9 +174501,6 @@
           "interceptions": 1,
           "pass_defended": 5
         }
-      },
-      "accolades": {
-        "probowl": 1
       },
       "draftGrade": {
         "tier": "Starter",
@@ -175803,9 +175296,6 @@
           "pass_defended": 10
         }
       },
-      "accolades": {
-        "probowl": 1
-      },
       "draftGrade": {
         "tier": "Starter",
         "score": 73.7,
@@ -176316,11 +175806,8 @@
           "pass_defended": 2
         }
       },
-      "accolades": {
-        "probowl": 3
-      },
       "draftGrade": {
-        "tier": "Elite",
+        "tier": "Starter",
         "score": 82.5,
         "classRank": 69,
         "classSize": 182,
@@ -177150,9 +176637,6 @@
           "interceptions": 0,
           "pass_defended": 0
         }
-      },
-      "accolades": {
-        "probowl": 1
       },
       "draftGrade": {
         "tier": "Starter",
@@ -180641,9 +180125,6 @@
           "team": "NO"
         }
       },
-      "accolades": {
-        "probowl": 1
-      },
       "draftGrade": {
         "tier": "Starter",
         "score": 86.8,
@@ -180837,10 +180318,10 @@
         }
       },
       "accolades": {
-        "probowl": 1
+        "probowl": 2
       },
       "draftGrade": {
-        "tier": "Starter",
+        "tier": "Elite",
         "score": 96.8,
         "classRank": 19,
         "classSize": 182,
@@ -183615,9 +183096,6 @@
           "qb_hits": 0
         }
       },
-      "accolades": {
-        "probowl": 1
-      },
       "draftGrade": {
         "tier": "Starter",
         "score": 65.2,
@@ -185221,6 +184699,9 @@
           "team": "HOU"
         }
       },
+      "accolades": {
+        "probowl": 1
+      },
       "draftGrade": {
         "tier": "Starter",
         "score": 97.1,
@@ -185465,9 +184946,6 @@
           "receiving_tds": 0,
           "team": "PHI"
         }
-      },
-      "accolades": {
-        "probowl": 1
       },
       "draftGrade": {
         "tier": "Starter",
@@ -186976,9 +186454,6 @@
           "qb_hits": 0
         }
       },
-      "accolades": {
-        "probowl": 1
-      },
       "draftGrade": {
         "tier": "Bust",
         "score": 0.0,
@@ -187416,9 +186891,6 @@
           "tackles_for_loss": 3,
           "qb_hits": 4
         }
-      },
-      "accolades": {
-        "probowl": 3
       },
       "draftGrade": {
         "tier": "Backup",
@@ -191520,9 +190992,6 @@
           "team": "KC"
         }
       },
-      "accolades": {
-        "probowl": 1
-      },
       "draftGrade": {
         "tier": "Starter",
         "score": 82.1,
@@ -191783,11 +191252,8 @@
           "team": "DAL"
         }
       },
-      "accolades": {
-        "probowl": 2
-      },
       "draftGrade": {
-        "tier": "Elite",
+        "tier": "Starter",
         "score": 97.9,
         "classRank": 6,
         "classSize": 195,
@@ -191936,6 +191402,9 @@
         "2023": 12,
         "2024": 17,
         "2025": 14
+      },
+      "accolades": {
+        "probowl": 1
       },
       "draftGrade": {
         "tier": "Starter",
@@ -192521,8 +191990,11 @@
         "2024": 17,
         "2025": 12
       },
+      "accolades": {
+        "probowl": 2
+      },
       "draftGrade": {
-        "tier": "Starter",
+        "tier": "Elite",
         "score": 91.6,
         "classRank": 53,
         "classSize": 195,
@@ -192748,6 +192220,9 @@
         "2024": 14,
         "2025": 14
       },
+      "accolades": {
+        "probowl": 1
+      },
       "draftGrade": {
         "tier": "Starter",
         "score": 95.9,
@@ -192832,9 +192307,6 @@
           "pass_defended": 2
         }
       },
-      "accolades": {
-        "probowl": 1
-      },
       "draftGrade": {
         "tier": "Backup",
         "score": 57.6,
@@ -192898,6 +192370,9 @@
         "2023": 14,
         "2024": 10,
         "2025": 5
+      },
+      "accolades": {
+        "probowl": 1
       },
       "draftGrade": {
         "tier": "Starter",
@@ -193702,6 +193177,9 @@
           "qb_hits": 5
         }
       },
+      "accolades": {
+        "probowl": 1
+      },
       "draftGrade": {
         "tier": "Starter",
         "score": 92.5,
@@ -194501,8 +193979,11 @@
           "qb_hits": 20
         }
       },
+      "accolades": {
+        "probowl": 3
+      },
       "draftGrade": {
-        "tier": "Starter",
+        "tier": "Elite",
         "score": 98.0,
         "classRank": 25,
         "classSize": 195,
@@ -194584,9 +194065,6 @@
           "interceptions": 1,
           "pass_defended": 12
         }
-      },
-      "accolades": {
-        "probowl": 1
       },
       "draftGrade": {
         "tier": "Starter",
@@ -195313,8 +194791,11 @@
           "team": "BAL"
         }
       },
+      "accolades": {
+        "probowl": 2
+      },
       "draftGrade": {
-        "tier": "Starter",
+        "tier": "Elite",
         "score": 98.6,
         "classRank": 4,
         "classSize": 195,
@@ -195531,11 +195012,10 @@
         }
       },
       "accolades": {
-        "opoy": true,
-        "probowl": 2
+        "opoy": true
       },
       "draftGrade": {
-        "tier": "Elite",
+        "tier": "Starter",
         "score": 87.5,
         "classRank": 8,
         "classSize": 195,
@@ -195879,9 +195359,6 @@
           "qb_hits": 1
         }
       },
-      "accolades": {
-        "probowl": 1
-      },
       "draftGrade": {
         "tier": "Starter",
         "score": 63.1,
@@ -196206,9 +195683,6 @@
         "2022": 11,
         "2023": 13,
         "2024": 3
-      },
-      "accolades": {
-        "probowl": 1
       },
       "draftGrade": {
         "tier": "Starter",
@@ -196771,9 +196245,6 @@
           "pass_defended": 7
         }
       },
-      "accolades": {
-        "probowl": 1
-      },
       "draftGrade": {
         "tier": "Starter",
         "score": 95.2,
@@ -197146,9 +196617,6 @@
           "tackles_for_loss": 0,
           "qb_hits": 2
         }
-      },
-      "accolades": {
-        "probowl": 1
       },
       "draftGrade": {
         "tier": "Starter",
@@ -197840,8 +197308,11 @@
         "2024": 16,
         "2025": 17
       },
+      "accolades": {
+        "probowl": 3
+      },
       "draftGrade": {
-        "tier": "Starter",
+        "tier": "Elite",
         "score": 98.6,
         "classRank": 38,
         "classSize": 195,
@@ -197897,6 +197368,9 @@
         "2023": 16,
         "2024": 13,
         "2025": 14
+      },
+      "accolades": {
+        "probowl": 1
       },
       "draftGrade": {
         "tier": "Starter",
@@ -198074,9 +197548,6 @@
           "receiving_tds": 3,
           "team": "NE"
         }
-      },
-      "accolades": {
-        "probowl": 1
       },
       "draftGrade": {
         "tier": "Starter",
@@ -198713,6 +198184,9 @@
           "qb_hits": 1
         }
       },
+      "accolades": {
+        "probowl": 1
+      },
       "draftGrade": {
         "tier": "Starter",
         "score": 96.1,
@@ -199085,9 +198559,6 @@
           "interceptions": 0,
           "pass_defended": 0
         }
-      },
-      "accolades": {
-        "probowl": 1
       },
       "draftGrade": {
         "tier": "Bust",
@@ -199547,6 +199018,9 @@
           "pass_defended": 7
         }
       },
+      "accolades": {
+        "probowl": 1
+      },
       "draftGrade": {
         "tier": "Starter",
         "score": 96.3,
@@ -199631,9 +199105,6 @@
           "tackles_for_loss": 0,
           "qb_hits": 0
         }
-      },
-      "accolades": {
-        "probowl": 1
       },
       "draftGrade": {
         "tier": "Backup",
@@ -200522,6 +199993,9 @@
           "pass_defended": 0
         }
       },
+      "accolades": {
+        "probowl": 2
+      },
       "draftGrade": {
         "tier": "Bust",
         "score": 0.0,
@@ -201046,9 +200520,6 @@
           "rushing_yards": 15,
           "team": "ARI"
         }
-      },
-      "accolades": {
-        "probowl": 1
       },
       "draftGrade": {
         "tier": "Bust",
@@ -203172,6 +202643,9 @@
         "2019": 16,
         "2025": 16
       },
+      "accolades": {
+        "probowl": 1
+      },
       "draftGrade": {
         "tier": "Starter",
         "score": 40.3,
@@ -203679,9 +203153,6 @@
           "receiving_tds": 0,
           "team": "NO"
         }
-      },
-      "accolades": {
-        "probowl": 1
       },
       "draftGrade": {
         "tier": "Starter",
@@ -204758,10 +204229,10 @@
         }
       },
       "accolades": {
-        "probowl": 3
+        "probowl": 1
       },
       "draftGrade": {
-        "tier": "Elite",
+        "tier": "Starter",
         "score": 98.1,
         "classRank": 5,
         "classSize": 195,
@@ -209930,10 +209401,10 @@
         }
       },
       "accolades": {
-        "probowl": 1
+        "probowl": 3
       },
       "draftGrade": {
-        "tier": "Starter",
+        "tier": "Elite",
         "score": 98.2,
         "classRank": 31,
         "classSize": 185,
@@ -210071,9 +209542,6 @@
           "sacks": 0,
           "team": "BUF"
         }
-      },
-      "accolades": {
-        "probowl": 1
       },
       "draftGrade": {
         "tier": "Starter",
@@ -210516,9 +209984,6 @@
           "pass_defended": 0
         }
       },
-      "accolades": {
-        "probowl": 1
-      },
       "draftGrade": {
         "tier": "Starter",
         "score": 65.0,
@@ -210879,8 +210344,11 @@
           "team": "SF"
         }
       },
+      "accolades": {
+        "probowl": 2
+      },
       "draftGrade": {
-        "tier": "Starter",
+        "tier": "Elite",
         "score": 95.8,
         "classRank": 5,
         "classSize": 185,
@@ -211251,8 +210719,7 @@
         }
       },
       "accolades": {
-        "droy": true,
-        "probowl": 1
+        "droy": true
       },
       "draftGrade": {
         "tier": "Starter",
@@ -211407,9 +210874,6 @@
           "team": "CLE"
         }
       },
-      "accolades": {
-        "probowl": 1
-      },
       "draftGrade": {
         "tier": "Starter",
         "score": 78.6,
@@ -211517,6 +210981,9 @@
           "interceptions": 0,
           "pass_defended": 1
         }
+      },
+      "accolades": {
+        "probowl": 1
       },
       "draftGrade": {
         "tier": "Starter",
@@ -211794,6 +211261,9 @@
           "interceptions": 6,
           "pass_defended": 15
         }
+      },
+      "accolades": {
+        "probowl": 1
       },
       "draftGrade": {
         "tier": "Starter",
@@ -212144,6 +211614,9 @@
         "2024": 17,
         "2025": 17
       },
+      "accolades": {
+        "probowl": 1
+      },
       "draftGrade": {
         "tier": "Starter",
         "score": 92.7,
@@ -212452,6 +211925,9 @@
           "receiving_tds": 1,
           "team": "JAX"
         }
+      },
+      "accolades": {
+        "probowl": 1
       },
       "draftGrade": {
         "tier": "Starter",
@@ -212923,6 +212399,9 @@
           "receiving_tds": 5,
           "team": "CLE"
         }
+      },
+      "accolades": {
+        "probowl": 1
       },
       "draftGrade": {
         "tier": "Starter",
@@ -213414,10 +212893,10 @@
         }
       },
       "accolades": {
-        "probowl": 1
+        "probowl": 3
       },
       "draftGrade": {
-        "tier": "Starter",
+        "tier": "Elite",
         "score": 76.8,
         "classRank": 78,
         "classSize": 185,
@@ -214622,6 +214101,9 @@
           "receiving_tds": 1,
           "team": "HOU"
         }
+      },
+      "accolades": {
+        "probowl": 1
       },
       "draftGrade": {
         "tier": "Starter",
@@ -215829,9 +215311,6 @@
           "team": "KC"
         }
       },
-      "accolades": {
-        "probowl": 1
-      },
       "draftGrade": {
         "tier": "Starter",
         "score": 83.6,
@@ -215902,8 +215381,11 @@
         "2024": 16,
         "2025": 15
       },
+      "accolades": {
+        "probowl": 3
+      },
       "draftGrade": {
-        "tier": "Starter",
+        "tier": "Elite",
         "score": 94.9,
         "classRank": 49,
         "classSize": 185,
@@ -216290,11 +215772,8 @@
           "team": "NO"
         }
       },
-      "accolades": {
-        "probowl": 2
-      },
       "draftGrade": {
-        "tier": "Elite",
+        "tier": "Starter",
         "score": 97.2,
         "classRank": 4,
         "classSize": 185,
@@ -217900,8 +217379,7 @@
         }
       },
       "accolades": {
-        "oroy": true,
-        "probowl": 1
+        "oroy": true
       },
       "draftGrade": {
         "tier": "Starter",
@@ -219113,6 +218591,9 @@
           "team": "MIA"
         }
       },
+      "accolades": {
+        "probowl": 1
+      },
       "draftGrade": {
         "tier": "Starter",
         "score": 84.0,
@@ -219309,8 +218790,11 @@
           "qb_hits": 36
         }
       },
+      "accolades": {
+        "probowl": 2
+      },
       "draftGrade": {
-        "tier": "Starter",
+        "tier": "Elite",
         "score": 93.2,
         "classRank": 38,
         "classSize": 185,
@@ -219593,9 +219077,6 @@
           "receiving_tds": 1,
           "team": "ARI"
         }
-      },
-      "accolades": {
-        "probowl": 1
       },
       "draftGrade": {
         "tier": "Starter",
@@ -220134,9 +219615,6 @@
           "interceptions": 0,
           "pass_defended": 1
         }
-      },
-      "accolades": {
-        "probowl": 1
       },
       "draftGrade": {
         "tier": "Starter",
@@ -220854,9 +220332,6 @@
           "team": "CHI"
         }
       },
-      "accolades": {
-        "probowl": 1
-      },
       "draftGrade": {
         "tier": "Backup",
         "score": 54.9,
@@ -221172,6 +220647,9 @@
           "interceptions": 0,
           "pass_defended": 0
         }
+      },
+      "accolades": {
+        "probowl": 1
       },
       "draftGrade": {
         "tier": "Backup",
@@ -222926,10 +222404,10 @@
         }
       },
       "accolades": {
-        "probowl": 1
+        "probowl": 3
       },
       "draftGrade": {
-        "tier": "Starter",
+        "tier": "Elite",
         "score": 96.8,
         "classRank": 12,
         "classSize": 185,
@@ -229075,9 +228553,6 @@
         "2021": 8,
         "2022": 1
       },
-      "accolades": {
-        "probowl": 1
-      },
       "draftGrade": {
         "tier": "Bust",
         "score": 0.0,
@@ -229781,8 +229256,11 @@
           "team": "TB"
         }
       },
+      "accolades": {
+        "probowl": 2
+      },
       "draftGrade": {
-        "tier": "Starter",
+        "tier": "Elite",
         "score": 85.5,
         "classRank": 2,
         "classSize": 200,
@@ -230066,6 +229544,9 @@
           "team": "MIN"
         }
       },
+      "accolades": {
+        "probowl": 2
+      },
       "draftGrade": {
         "tier": "Starter",
         "score": 71.8,
@@ -230159,10 +229640,10 @@
         }
       },
       "accolades": {
-        "probowl": 1
+        "probowl": 3
       },
       "draftGrade": {
-        "tier": "Starter",
+        "tier": "Elite",
         "score": 92.6,
         "classRank": 46,
         "classSize": 200,
@@ -230314,10 +229795,10 @@
         "2025": 17
       },
       "accolades": {
-        "probowl": 1
+        "probowl": 3
       },
       "draftGrade": {
-        "tier": "Starter",
+        "tier": "Elite",
         "score": 87.6,
         "classRank": 62,
         "classSize": 200,
@@ -230469,8 +229950,11 @@
           "team": "BUF"
         }
       },
+      "accolades": {
+        "probowl": 3
+      },
       "draftGrade": {
-        "tier": "Starter",
+        "tier": "Elite",
         "score": 86.3,
         "classRank": 1,
         "classSize": 200,
@@ -230575,8 +230059,11 @@
           "pass_defended": 4
         }
       },
+      "accolades": {
+        "probowl": 3
+      },
       "draftGrade": {
-        "tier": "Starter",
+        "tier": "Elite",
         "score": 90.2,
         "classRank": 41,
         "classSize": 200,
@@ -230820,8 +230307,11 @@
           "pass_defended": 4
         }
       },
+      "accolades": {
+        "probowl": 2
+      },
       "draftGrade": {
-        "tier": "Starter",
+        "tier": "Elite",
         "score": 89.6,
         "classRank": 51,
         "classSize": 200,
@@ -230918,6 +230408,9 @@
           "tackles_for_loss": 10,
           "qb_hits": 13
         }
+      },
+      "accolades": {
+        "probowl": 1
       },
       "draftGrade": {
         "tier": "Starter",
@@ -231347,7 +230840,7 @@
         }
       },
       "accolades": {
-        "probowl": 1
+        "probowl": 2
       },
       "draftGrade": {
         "tier": "Starter",
@@ -231533,9 +231026,6 @@
           "qb_hits": 0
         }
       },
-      "accolades": {
-        "probowl": 1
-      },
       "draftGrade": {
         "tier": "Backup",
         "score": 34.5,
@@ -231588,8 +231078,11 @@
         "2023": 14,
         "2024": 16
       },
+      "accolades": {
+        "probowl": 2
+      },
       "draftGrade": {
-        "tier": "Starter",
+        "tier": "Elite",
         "score": 78.9,
         "classRank": 80,
         "classSize": 200,
@@ -232790,10 +232283,11 @@
       },
       "accolades": {
         "mvp": true,
-        "cpoy": true
+        "cpoy": true,
+        "probowl": 2
       },
       "draftGrade": {
-        "tier": "Starter",
+        "tier": "Elite",
         "score": 83.8,
         "classRank": 3,
         "classSize": 200,
@@ -233451,6 +232945,9 @@
           "rushing_yards": 0,
           "team": "DEN"
         }
+      },
+      "accolades": {
+        "probowl": 1
       },
       "draftGrade": {
         "tier": "Starter",
@@ -235308,6 +234805,9 @@
         "2024": 17,
         "2025": 13
       },
+      "accolades": {
+        "probowl": 1
+      },
       "draftGrade": {
         "tier": "Starter",
         "score": 89.7,
@@ -235990,6 +235490,9 @@
           "tackles_for_loss": 5,
           "qb_hits": 2
         }
+      },
+      "accolades": {
+        "probowl": 2
       },
       "draftGrade": {
         "tier": "Starter",
@@ -242439,9 +241942,6 @@
       "espnRank": 105,
       "espnGrade": 70.0,
       "espnId": "101843",
-      "accolades": {
-        "probowl": 1
-      },
       "draftGrade": {
         "tier": "Bust",
         "score": 0.0,
@@ -243638,6 +243138,9 @@
         "2023": 16,
         "2024": 12,
         "2025": 11
+      },
+      "accolades": {
+        "probowl": 1
       },
       "draftGrade": {
         "tier": "Starter",
@@ -247759,6 +247262,9 @@
           "pass_defended": 6
         }
       },
+      "accolades": {
+        "probowl": 1
+      },
       "draftGrade": {
         "tier": "Starter",
         "score": 70.4,
@@ -248463,6 +247969,9 @@
       "actualPick": 247,
       "actualTeam": "JAX",
       "combineData": null,
+      "accolades": {
+        "probowl": 1
+      },
       "draftGrade": {
         "tier": "Bust",
         "score": 0.0,
@@ -249256,10 +248765,11 @@
         }
       },
       "accolades": {
-        "droy": true
+        "droy": true,
+        "probowl": 2
       },
       "draftGrade": {
-        "tier": "Starter",
+        "tier": "Elite",
         "score": 92.3,
         "classRank": 27,
         "classSize": 183,
@@ -249350,8 +248860,11 @@
           "qb_hits": 18
         }
       },
+      "accolades": {
+        "probowl": 3
+      },
       "draftGrade": {
-        "tier": "Starter",
+        "tier": "Elite",
         "score": 95.1,
         "classRank": 35,
         "classSize": 183,
@@ -250211,6 +249724,9 @@
           "pass_defended": 1
         }
       },
+      "accolades": {
+        "probowl": 1
+      },
       "draftGrade": {
         "tier": "Starter",
         "score": 75.9,
@@ -250361,8 +249877,11 @@
         "2024": 17,
         "2025": 17
       },
+      "accolades": {
+        "probowl": 3
+      },
       "draftGrade": {
-        "tier": "Starter",
+        "tier": "Elite",
         "score": 81.9,
         "classRank": 53,
         "classSize": 183,
@@ -250537,6 +250056,9 @@
           "qb_hits": 18
         }
       },
+      "accolades": {
+        "probowl": 1
+      },
       "draftGrade": {
         "tier": "Starter",
         "score": 87.6,
@@ -250635,8 +250157,11 @@
           "qb_hits": 16
         }
       },
+      "accolades": {
+        "probowl": 2
+      },
       "draftGrade": {
-        "tier": "Starter",
+        "tier": "Elite",
         "score": 90.2,
         "classRank": 43,
         "classSize": 183,
@@ -250785,8 +250310,11 @@
           "qb_hits": 9
         }
       },
+      "accolades": {
+        "probowl": 2
+      },
       "draftGrade": {
-        "tier": "Starter",
+        "tier": "Elite",
         "score": 90.9,
         "classRank": 40,
         "classSize": 183,
@@ -251201,6 +250729,9 @@
           "team": "GB"
         }
       },
+      "accolades": {
+        "probowl": 1
+      },
       "draftGrade": {
         "tier": "Starter",
         "score": 92.4,
@@ -251400,6 +250931,9 @@
           "tackles_for_loss": 9,
           "qb_hits": 12
         }
+      },
+      "accolades": {
+        "probowl": 1
       },
       "draftGrade": {
         "tier": "Starter",
@@ -251979,6 +251513,9 @@
           "interceptions": 0,
           "pass_defended": 0
         }
+      },
+      "accolades": {
+        "probowl": 1
       },
       "draftGrade": {
         "tier": "Starter",
@@ -253086,6 +252623,9 @@
         "2023": 17,
         "2024": 5,
         "2025": 7
+      },
+      "accolades": {
+        "probowl": 2
       },
       "draftGrade": {
         "tier": "Starter",
@@ -254540,6 +254080,9 @@
           "team": "SEA"
         }
       },
+      "accolades": {
+        "probowl": 1
+      },
       "draftGrade": {
         "tier": "Starter",
         "score": 87.8,
@@ -254637,6 +254180,9 @@
           "tackles_for_loss": 15,
           "qb_hits": 40
         }
+      },
+      "accolades": {
+        "probowl": 1
       },
       "draftGrade": {
         "tier": "Starter",
@@ -255679,6 +255225,9 @@
           "rushing_yards": 2,
           "team": "WAS"
         }
+      },
+      "accolades": {
+        "probowl": 1
       },
       "draftGrade": {
         "tier": "Starter",
@@ -256803,6 +256352,9 @@
         "2018": 16,
         "2019": 16,
         "2025": 16
+      },
+      "accolades": {
+        "probowl": 1
       },
       "draftGrade": {
         "tier": "Starter",
@@ -258005,8 +257557,11 @@
           "qb_hits": 20
         }
       },
+      "accolades": {
+        "probowl": 3
+      },
       "draftGrade": {
-        "tier": "Starter",
+        "tier": "Elite",
         "score": 91.7,
         "classRank": 28,
         "classSize": 183,
@@ -258194,6 +257749,9 @@
           "interceptions": 3,
           "pass_defended": 12
         }
+      },
+      "accolades": {
+        "probowl": 1
       },
       "draftGrade": {
         "tier": "Starter",
@@ -261257,6 +260815,9 @@
           "pass_defended": 6
         }
       },
+      "accolades": {
+        "probowl": 1
+      },
       "draftGrade": {
         "tier": "Starter",
         "score": 82.1,
@@ -263183,6 +262744,9 @@
           "sacks": 29,
           "team": "LV"
         }
+      },
+      "accolades": {
+        "probowl": 1
       },
       "draftGrade": {
         "tier": "Starter",
@@ -267868,7 +267432,8 @@
         }
       },
       "accolades": {
-        "cpoy": true
+        "cpoy": true,
+        "probowl": 2
       },
       "draftGrade": {
         "tier": "Starter",
@@ -268217,6 +267782,9 @@
           "team": "MIA"
         }
       },
+      "accolades": {
+        "probowl": 1
+      },
       "draftGrade": {
         "tier": "Starter",
         "score": 70.1,
@@ -268345,7 +267913,8 @@
         }
       },
       "accolades": {
-        "oroy": true
+        "oroy": true,
+        "probowl": 1
       },
       "draftGrade": {
         "tier": "Starter",
@@ -268437,6 +268006,9 @@
           "tackles_for_loss": 0,
           "qb_hits": 0
         }
+      },
+      "accolades": {
+        "probowl": 1
       },
       "draftGrade": {
         "tier": "Starter",
@@ -268789,8 +268361,11 @@
         "2024": 15,
         "2025": 12
       },
+      "accolades": {
+        "probowl": 3
+      },
       "draftGrade": {
-        "tier": "Starter",
+        "tier": "Elite",
         "score": 78.4,
         "classRank": 45,
         "classSize": 201,
@@ -268983,6 +268558,9 @@
           "team": "CLE"
         }
       },
+      "accolades": {
+        "probowl": 1
+      },
       "draftGrade": {
         "tier": "Starter",
         "score": 77.7,
@@ -269152,8 +268730,11 @@
           "team": "DAL"
         }
       },
+      "accolades": {
+        "probowl": 3
+      },
       "draftGrade": {
-        "tier": "Starter",
+        "tier": "Elite",
         "score": 88.1,
         "classRank": 8,
         "classSize": 201,
@@ -269562,7 +269143,8 @@
         }
       },
       "accolades": {
-        "opoy": true
+        "opoy": true,
+        "probowl": 1
       },
       "draftGrade": {
         "tier": "Elite",
@@ -270112,6 +269694,9 @@
           "pass_defended": 7
         }
       },
+      "accolades": {
+        "probowl": 2
+      },
       "draftGrade": {
         "tier": "Starter",
         "score": 79.8,
@@ -270501,6 +270086,9 @@
           "team": "CIN"
         }
       },
+      "accolades": {
+        "probowl": 1
+      },
       "draftGrade": {
         "tier": "Starter",
         "score": 79.8,
@@ -270718,6 +270306,9 @@
           "team": "CHI"
         }
       },
+      "accolades": {
+        "probowl": 1
+      },
       "draftGrade": {
         "tier": "Starter",
         "score": 81.2,
@@ -270803,6 +270394,9 @@
           "interceptions": 8,
           "pass_defended": 11
         }
+      },
+      "accolades": {
+        "probowl": 1
       },
       "draftGrade": {
         "tier": "Starter",
@@ -271011,6 +270605,9 @@
         "2024": 16,
         "2025": 2
       },
+      "accolades": {
+        "probowl": 1
+      },
       "draftGrade": {
         "tier": "Starter",
         "score": 50.8,
@@ -271203,8 +270800,11 @@
           "team": "IND"
         }
       },
+      "accolades": {
+        "probowl": 2
+      },
       "draftGrade": {
-        "tier": "Starter",
+        "tier": "Elite",
         "score": 88.9,
         "classRank": 7,
         "classSize": 201,
@@ -271535,10 +271135,10 @@
       },
       "accolades": {
         "allpro2": 1,
-        "probowl": 2
+        "probowl": 1
       },
       "draftGrade": {
-        "tier": "Elite",
+        "tier": "Starter",
         "score": 67.4,
         "classRank": 73,
         "classSize": 201,
@@ -271953,6 +271553,9 @@
           "pass_defended": 8
         }
       },
+      "accolades": {
+        "probowl": 2
+      },
       "draftGrade": {
         "tier": "Starter",
         "score": 69.6,
@@ -272279,6 +271882,9 @@
           "sacks": 38,
           "team": "PHI"
         }
+      },
+      "accolades": {
+        "probowl": 2
       },
       "draftGrade": {
         "tier": "Starter",
@@ -273772,6 +273378,9 @@
           "qb_hits": 17
         }
       },
+      "accolades": {
+        "probowl": 1
+      },
       "draftGrade": {
         "tier": "Starter",
         "score": 87.6,
@@ -274020,6 +273629,9 @@
           "interceptions": 1,
           "pass_defended": 4
         }
+      },
+      "accolades": {
+        "probowl": 2
       },
       "draftGrade": {
         "tier": "Backup",
@@ -275265,6 +274877,9 @@
           "tackles_for_loss": 18,
           "qb_hits": 22
         }
+      },
+      "accolades": {
+        "probowl": 1
       },
       "draftGrade": {
         "tier": "Starter",
@@ -286549,10 +286164,11 @@
       },
       "accolades": {
         "oroy": true,
-        "opoy": true
+        "opoy": true,
+        "probowl": 3
       },
       "draftGrade": {
-        "tier": "Starter",
+        "tier": "Elite",
         "score": 85.1,
         "classRank": 6,
         "classSize": 189,
@@ -286692,8 +286308,11 @@
         "2024": 17,
         "2025": 16
       },
+      "accolades": {
+        "probowl": 3
+      },
       "draftGrade": {
-        "tier": "Starter",
+        "tier": "Elite",
         "score": 73.5,
         "classRank": 38,
         "classSize": 189,
@@ -286771,6 +286390,9 @@
           "interceptions": 1,
           "pass_defended": 13
         }
+      },
+      "accolades": {
+        "probowl": 2
       },
       "draftGrade": {
         "tier": "Backup",
@@ -286852,8 +286474,11 @@
           "pass_defended": 11
         }
       },
+      "accolades": {
+        "probowl": 3
+      },
       "draftGrade": {
-        "tier": "Starter",
+        "tier": "Elite",
         "score": 75.7,
         "classRank": 39,
         "classSize": 189,
@@ -287132,10 +286757,11 @@
         }
       },
       "accolades": {
-        "droy": true
+        "droy": true,
+        "probowl": 3
       },
       "draftGrade": {
-        "tier": "Starter",
+        "tier": "Elite",
         "score": 88.6,
         "classRank": 27,
         "classSize": 189,
@@ -287179,6 +286805,9 @@
         "2022": 3,
         "2023": 17,
         "2024": 15
+      },
+      "accolades": {
+        "probowl": 1
       },
       "draftGrade": {
         "tier": "Starter",
@@ -288966,6 +288595,9 @@
         "2024": 15,
         "2025": 14
       },
+      "accolades": {
+        "probowl": 2
+      },
       "draftGrade": {
         "tier": "Starter",
         "score": 67.3,
@@ -289595,8 +289227,7 @@
       },
       "accolades": {
         "allpro1": 1,
-        "allpro2": 1,
-        "probowl": 2
+        "allpro2": 1
       },
       "draftGrade": {
         "tier": "Elite",
@@ -289942,6 +289573,9 @@
           "interceptions": 1,
           "pass_defended": 3
         }
+      },
+      "accolades": {
+        "probowl": 1
       },
       "draftGrade": {
         "tier": "Starter",
@@ -290659,8 +290293,11 @@
         "2024": 16,
         "2025": 17
       },
+      "accolades": {
+        "probowl": 3
+      },
       "draftGrade": {
-        "tier": "Starter",
+        "tier": "Elite",
         "score": 74.3,
         "classRank": 37,
         "classSize": 189,
@@ -292585,6 +292222,9 @@
           "team": "HOU"
         }
       },
+      "accolades": {
+        "probowl": 2
+      },
       "draftGrade": {
         "tier": "Starter",
         "score": 72.1,
@@ -293132,6 +292772,9 @@
         "2024": 17,
         "2025": 17
       },
+      "accolades": {
+        "probowl": 1
+      },
       "draftGrade": {
         "tier": "Starter",
         "score": 63.8,
@@ -293199,6 +292842,9 @@
           "interceptions": 0,
           "pass_defended": 1
         }
+      },
+      "accolades": {
+        "probowl": 1
       },
       "draftGrade": {
         "tier": "Bust",
@@ -294163,8 +293809,11 @@
           "team": "DET"
         }
       },
+      "accolades": {
+        "probowl": 3
+      },
       "draftGrade": {
-        "tier": "Starter",
+        "tier": "Elite",
         "score": 81.7,
         "classRank": 8,
         "classSize": 189,
@@ -294294,6 +293943,9 @@
         "2023": 14,
         "2024": 8,
         "2025": 17
+      },
+      "accolades": {
+        "probowl": 1
       },
       "draftGrade": {
         "tier": "Starter",
@@ -301582,6 +301234,9 @@
         "2024": 16,
         "2025": 10
       },
+      "accolades": {
+        "probowl": 2
+      },
       "draftGrade": {
         "tier": "Starter",
         "score": 69.7,
@@ -302881,6 +302536,9 @@
           "team": "PIT"
         }
       },
+      "accolades": {
+        "probowl": 1
+      },
       "draftGrade": {
         "tier": "Bust",
         "score": 23.9,
@@ -303610,6 +303268,9 @@
           "qb_hits": 17
         }
       },
+      "accolades": {
+        "probowl": 2
+      },
       "draftGrade": {
         "tier": "Starter",
         "score": 68.4,
@@ -303684,6 +303345,9 @@
           "pass_defended": 18
         }
       },
+      "accolades": {
+        "probowl": 2
+      },
       "draftGrade": {
         "tier": "Starter",
         "score": 68.8,
@@ -303726,7 +303390,8 @@
         }
       },
       "accolades": {
-        "droy": true
+        "droy": true,
+        "probowl": 1
       },
       "draftGrade": {
         "tier": "Starter",
@@ -304425,6 +304090,9 @@
           "pass_defended": 9
         }
       },
+      "accolades": {
+        "probowl": 3
+      },
       "draftGrade": {
         "tier": "Backup",
         "score": 56.1,
@@ -305104,8 +304772,11 @@
         "2024": 16,
         "2025": 16
       },
+      "accolades": {
+        "probowl": 3
+      },
       "draftGrade": {
-        "tier": "Starter",
+        "tier": "Elite",
         "score": 58.4,
         "classRank": 49,
         "classSize": 207,
@@ -305150,8 +304821,11 @@
         "2024": 17,
         "2025": 17
       },
+      "accolades": {
+        "probowl": 3
+      },
       "draftGrade": {
-        "tier": "Starter",
+        "tier": "Elite",
         "score": 57.3,
         "classRank": 50,
         "classSize": 207,
@@ -305209,6 +304883,9 @@
           "interceptions": 0,
           "pass_defended": 0
         }
+      },
+      "accolades": {
+        "probowl": 1
       },
       "draftGrade": {
         "tier": "Backup",
@@ -305289,6 +304966,9 @@
           "interceptions": 1,
           "pass_defended": 4
         }
+      },
+      "accolades": {
+        "probowl": 1
       },
       "draftGrade": {
         "tier": "Backup",
@@ -306906,6 +306586,9 @@
         "2024": 16,
         "2025": 13
       },
+      "accolades": {
+        "probowl": 2
+      },
       "draftGrade": {
         "tier": "Starter",
         "score": 30.8,
@@ -306988,6 +306671,9 @@
           "rushing_yards": -6,
           "team": "PIT"
         }
+      },
+      "accolades": {
+        "probowl": 1
       },
       "draftGrade": {
         "tier": "Starter",
@@ -307231,6 +306917,9 @@
           "receiving_tds": 2,
           "team": "ARI"
         }
+      },
+      "accolades": {
+        "probowl": 2
       },
       "draftGrade": {
         "tier": "Starter",
@@ -307758,8 +307447,11 @@
           "team": "BUF"
         }
       },
+      "accolades": {
+        "probowl": 3
+      },
       "draftGrade": {
-        "tier": "Starter",
+        "tier": "Elite",
         "score": 71.5,
         "classRank": 5,
         "classSize": 207,
@@ -307834,6 +307526,9 @@
           "tackles_for_loss": 16,
           "qb_hits": 24
         }
+      },
+      "accolades": {
+        "probowl": 2
       },
       "draftGrade": {
         "tier": "Starter",
@@ -312379,6 +312074,9 @@
           "team": "DAL"
         }
       },
+      "accolades": {
+        "probowl": 2
+      },
       "draftGrade": {
         "tier": "Backup",
         "score": 59.4,
@@ -312413,6 +312111,9 @@
       "espnRank": 182,
       "espnGrade": 58.0,
       "espnId": "106042",
+      "accolades": {
+        "probowl": 1
+      },
       "draftGrade": {
         "tier": "Bust",
         "score": 0.0,
@@ -314574,6 +314275,9 @@
           "team": "LA"
         }
       },
+      "accolades": {
+        "probowl": 1
+      },
       "draftGrade": {
         "tier": "Starter",
         "score": 67.0,
@@ -314745,6 +314449,9 @@
           "interceptions": 0,
           "pass_defended": 5
         }
+      },
+      "accolades": {
+        "probowl": 1
       },
       "draftGrade": {
         "tier": "Starter",
@@ -319930,6 +319637,9 @@
           "team": "SF"
         }
       },
+      "accolades": {
+        "probowl": 1
+      },
       "draftGrade": {
         "tier": "Starter",
         "score": 56.4,
@@ -320101,7 +319811,8 @@
         }
       },
       "accolades": {
-        "oroy": true
+        "oroy": true,
+        "probowl": 1
       },
       "draftGrade": {
         "tier": "Starter",
@@ -320157,7 +319868,8 @@
       },
       "accolades": {
         "droy": true,
-        "allpro1": 2
+        "allpro1": 2,
+        "probowl": 2
       },
       "draftGrade": {
         "tier": "Elite",
@@ -320312,6 +320024,9 @@
           "interceptions": 0,
           "pass_defended": 9
         }
+      },
+      "accolades": {
+        "probowl": 3
       },
       "draftGrade": {
         "tier": "Bust",
@@ -320508,6 +320223,9 @@
           "team": "ATL"
         }
       },
+      "accolades": {
+        "probowl": 2
+      },
       "draftGrade": {
         "tier": "Starter",
         "score": 69.1,
@@ -320577,6 +320295,9 @@
           "tackles_for_loss": 12,
           "qb_hits": 16
         }
+      },
+      "accolades": {
+        "probowl": 2
       },
       "draftGrade": {
         "tier": "Starter",
@@ -320747,8 +320468,11 @@
           "team": "DET"
         }
       },
+      "accolades": {
+        "probowl": 3
+      },
       "draftGrade": {
-        "tier": "Starter",
+        "tier": "Elite",
         "score": 68.8,
         "classRank": 6,
         "classSize": 183,
@@ -321059,6 +320783,9 @@
           "pass_defended": 11
         }
       },
+      "accolades": {
+        "probowl": 1
+      },
       "draftGrade": {
         "tier": "Backup",
         "score": 35.9,
@@ -321130,6 +320857,9 @@
           "interceptions": 0,
           "pass_defended": 5
         }
+      },
+      "accolades": {
+        "probowl": 1
       },
       "draftGrade": {
         "tier": "Backup",
@@ -321273,6 +321003,9 @@
           "rushing_yards": 26,
           "team": "SEA"
         }
+      },
+      "accolades": {
+        "probowl": 2
       },
       "draftGrade": {
         "tier": "Backup",
@@ -321419,6 +321152,9 @@
           "rushing_yards": 56,
           "team": "BAL"
         }
+      },
+      "accolades": {
+        "probowl": 2
       },
       "draftGrade": {
         "tier": "Backup",
@@ -321629,6 +321365,9 @@
           "receiving_tds": 2,
           "team": "BUF"
         }
+      },
+      "accolades": {
+        "probowl": 1
       },
       "draftGrade": {
         "tier": "Backup",
@@ -322227,6 +321966,9 @@
           "receiving_tds": 7,
           "team": "DET"
         }
+      },
+      "accolades": {
+        "probowl": 1
       },
       "draftGrade": {
         "tier": "Starter",
@@ -322904,6 +322646,9 @@
           "pass_defended": 16
         }
       },
+      "accolades": {
+        "probowl": 1
+      },
       "draftGrade": {
         "tier": "Starter",
         "score": 60.2,
@@ -323477,6 +323222,9 @@
           "qb_hits": 16
         }
       },
+      "accolades": {
+        "probowl": 1
+      },
       "draftGrade": {
         "tier": "Starter",
         "score": 67.8,
@@ -324010,6 +323758,9 @@
           "team": "DEN"
         }
       },
+      "accolades": {
+        "probowl": 2
+      },
       "draftGrade": {
         "tier": "Bust",
         "score": 0.0,
@@ -324439,6 +324190,9 @@
           "tackles_for_loss": 12,
           "qb_hits": 13
         }
+      },
+      "accolades": {
+        "probowl": 1
       },
       "draftGrade": {
         "tier": "Starter",
@@ -324921,6 +324675,9 @@
           "pass_defended": 1
         }
       },
+      "accolades": {
+        "probowl": 1
+      },
       "draftGrade": {
         "tier": "Backup",
         "score": 49.5,
@@ -325367,6 +325124,9 @@
           "receiving_tds": 3,
           "team": "MIA"
         }
+      },
+      "accolades": {
+        "probowl": 1
       },
       "draftGrade": {
         "tier": "Bust",
@@ -330920,6 +330680,9 @@
           "team": "LA"
         }
       },
+      "accolades": {
+        "probowl": 2
+      },
       "draftGrade": {
         "tier": "Starter",
         "score": 63.4,
@@ -335254,7 +335017,8 @@
         }
       },
       "accolades": {
-        "oroy": true
+        "oroy": true,
+        "probowl": 1
       }
     },
     {
@@ -335320,6 +335084,9 @@
           "sacks": 34,
           "team": "NE"
         }
+      },
+      "accolades": {
+        "probowl": 2
       }
     },
     {
@@ -335420,6 +335187,9 @@
         "2024": 16,
         "2025": 4
       },
+      "accolades": {
+        "probowl": 1
+      },
       "draftGrade": {
         "tier": "Backup",
         "score": 0.0,
@@ -335480,6 +335250,9 @@
           "rushing_yards": 2,
           "team": "NYG"
         }
+      },
+      "accolades": {
+        "probowl": 1
       },
       "draftGrade": {
         "tier": "Bust",
@@ -335817,6 +335590,9 @@
           "team": "LV"
         }
       },
+      "accolades": {
+        "probowl": 2
+      },
       "draftGrade": {
         "tier": "Bust",
         "score": 0.0,
@@ -335954,6 +335730,9 @@
           "tackles_for_loss": 2,
           "qb_hits": 1
         }
+      },
+      "accolades": {
+        "probowl": 1
       },
       "draftGrade": {
         "tier": "Bust",
@@ -336121,7 +335900,8 @@
         }
       },
       "accolades": {
-        "droy": true
+        "droy": true,
+        "probowl": 2
       },
       "draftGrade": {
         "tier": "Bust",
@@ -336264,6 +336044,9 @@
           "pass_defended": 12
         }
       },
+      "accolades": {
+        "probowl": 1
+      },
       "draftGrade": {
         "tier": "Bust",
         "score": 0.0,
@@ -336314,6 +336097,9 @@
           "rushing_yards": 48,
           "team": "JAX"
         }
+      },
+      "accolades": {
+        "probowl": 1
       },
       "draftGrade": {
         "tier": "Bust",
@@ -337256,6 +337042,9 @@
           "pass_defended": 6
         }
       },
+      "accolades": {
+        "probowl": 1
+      },
       "draftGrade": {
         "tier": "Bust",
         "score": 0.0,
@@ -337375,6 +337164,9 @@
           "interceptions": 3,
           "pass_defended": 10
         }
+      },
+      "accolades": {
+        "probowl": 1
       },
       "draftGrade": {
         "tier": "Bust",
@@ -339236,6 +339028,9 @@
           "pass_defended": 11
         }
       },
+      "accolades": {
+        "probowl": 1
+      },
       "draftGrade": {
         "tier": "Bust",
         "score": 0.0,
@@ -341042,8 +340837,7 @@
         }
       },
       "accolades": {
-        "allpro1": 4,
-        "probowl": 2
+        "allpro1": 4
       },
       "draftGrade": {
         "tier": "Starter",
@@ -348889,7 +348683,10 @@
       },
       "espnRank": 6,
       "espnGrade": 93.0,
-      "espnId": "109258"
+      "espnId": "109258",
+      "accolades": {
+        "probowl": 1
+      }
     },
     {
       "id": "jalon walker-de-georgia",
@@ -351121,11 +350918,10 @@
         }
       },
       "accolades": {
-        "allpro2": 1,
-        "probowl": 4
+        "allpro2": 1
       },
       "draftGrade": {
-        "tier": "Elite",
+        "tier": "Starter",
         "score": 25.2,
         "classRank": 2,
         "classSize": 17,
@@ -352462,7 +352258,10 @@
       },
       "espnRank": 173,
       "espnGrade": 55.0,
-      "espnId": "109453"
+      "espnId": "109453",
+      "accolades": {
+        "probowl": 1
+      }
     },
     {
       "id": "bhayshul tuten-rb-virginia tech",
@@ -354174,7 +353973,10 @@
       },
       "espnRank": 35,
       "espnGrade": 87.0,
-      "espnId": "109192"
+      "espnId": "109192",
+      "accolades": {
+        "probowl": 1
+      }
     },
     {
       "id": "mac mcwilliams-cb-central florida",
@@ -359422,8 +359224,7 @@
         }
       },
       "accolades": {
-        "allpro1": 1,
-        "probowl": 2
+        "allpro1": 1
       }
     },
     {
@@ -364048,7 +363849,8 @@
         }
       },
       "accolades": {
-        "opoy": true
+        "opoy": true,
+        "probowl": 1
       }
     },
     {
