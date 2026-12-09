@@ -2,14 +2,14 @@
   "year": 2026,
   "predraftSourceCount": 565,
   "totalPicks": 257,
-  "matchedPicks": 242,
+  "matchedPicks": 241,
   "stats": {
-    "matchedPairs": 242,
+    "matchedPairs": 241,
     "exactMatches": 5,
     "within5": 33,
     "within10": 60,
-    "meanAbsRankDelta": 52.16,
-    "meanAbsValueDelta": 87.7,
+    "meanAbsRankDelta": 52.05,
+    "meanAbsValueDelta": 87.95,
     "perSource": {
       "walter_football": {
         "sample": 14,
@@ -17,14 +17,14 @@
         "meanAbsValueDelta": 189.29
       },
       "espn": {
-        "sample": 241,
-        "meanAbsRankDelta": 51.28,
-        "meanAbsValueDelta": 107.64
+        "sample": 240,
+        "meanAbsRankDelta": 51.17,
+        "meanAbsValueDelta": 107.98
       },
       "cbs_sports": {
-        "sample": 219,
+        "sample": 218,
         "meanAbsRankDelta": 56.3,
-        "meanAbsValueDelta": 123.86
+        "meanAbsValueDelta": 124.3
       },
       "tankathon": {
         "sample": 169,
@@ -3720,24 +3720,21 @@
       "matched": true
     },
     {
-      "name": "Enrique Cruz Jr.",
-      "position": "OT",
+      "name": "Enrique Cruz",
+      "position": "OL",
       "positionGroup": "OL",
       "school": "Kansas",
-      "consensusRank": 257,
-      "rankBySource": {
-        "espn": 258,
-        "cbs_sports": 234
-      },
+      "consensusRank": null,
+      "rankBySource": {},
       "actualPick": 179,
       "actualRound": 5,
       "actualTeam": "SFO",
-      "rankDelta": -78,
+      "rankDelta": null,
       "consensusValue": 0.0,
       "actualValue": 27.0,
       "valueDelta": 27.0,
-      "category": "rose",
-      "matched": true
+      "category": "surprise",
+      "matched": false
     },
     {
       "name": "Seydou Traore",
@@ -6426,6 +6423,26 @@
       "rankBySource": {
         "espn": 221,
         "cbs_sports": 270
+      },
+      "actualPick": null,
+      "actualRound": null,
+      "actualTeam": null,
+      "rankDelta": null,
+      "consensusValue": 0.0,
+      "actualValue": 0.0,
+      "valueDelta": -0.0,
+      "category": "undrafted",
+      "matched": true
+    },
+    {
+      "name": "Enrique Cruz Jr.",
+      "position": "OT",
+      "positionGroup": "OL",
+      "school": "Kansas",
+      "consensusRank": 257,
+      "rankBySource": {
+        "espn": 258,
+        "cbs_sports": 234
       },
       "actualPick": null,
       "actualRound": null,
@@ -12695,6 +12712,23 @@
       "matched": false
     },
     {
+      "name": "Enrique Cruz",
+      "position": "OL",
+      "positionGroup": "OL",
+      "school": "Kansas",
+      "consensusRank": null,
+      "rankBySource": {},
+      "actualPick": 179,
+      "actualRound": 5,
+      "actualTeam": "SFO",
+      "rankDelta": null,
+      "consensusValue": 0.0,
+      "actualValue": 27.0,
+      "valueDelta": 27.0,
+      "category": "surprise",
+      "matched": false
+    },
+    {
       "name": "Anterio Thompson",
       "position": "DT",
       "positionGroup": "DL",
@@ -12789,23 +12823,6 @@
       "actualPick": 240,
       "actualRound": 7,
       "actualTeam": "JAX",
-      "rankDelta": null,
-      "consensusValue": 0.0,
-      "actualValue": 0.0,
-      "valueDelta": 0.0,
-      "category": "surprise",
-      "matched": false
-    },
-    {
-      "name": "Michael Dansby",
-      "position": "DB",
-      "positionGroup": "DB",
-      "school": "Arizona",
-      "consensusRank": null,
-      "rankBySource": {},
-      "actualPick": 255,
-      "actualRound": 7,
-      "actualTeam": "SEA",
       "rankDelta": null,
       "consensusValue": 0.0,
       "actualValue": 0.0,
