@@ -1,11 +1,15 @@
 {
-  "lastUpdated": "2026-12-13T20:29:01Z",
-  "prospectCount": 735,
+  "lastUpdated": "2026-12-14T23:40:53Z",
+  "prospectCount": 734,
   "draftYear": 2027,
   "sources": {
     "walter_football": {
       "status": "ok",
       "count": 16
+    },
+    "espn": {
+      "status": "ok",
+      "count": 500
     },
     "cbs_sports": {
       "status": "ok",
@@ -13,11 +17,7 @@
     },
     "tankathon": {
       "status": "ok",
-      "count": 172
-    },
-    "espn": {
-      "status": "ok",
-      "count": 500
+      "count": 171
     }
   }
 }
